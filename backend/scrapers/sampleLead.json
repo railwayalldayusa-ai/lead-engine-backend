@@ -1,0 +1,15 @@
+{
+  "source": "reddit",
+  "text": "My roof is leaking after hail last night...",
+  "url": "...",
+  "qualityScore": 92,
+  "summary": "Possible hail damage claim with active leak.",
+  "damageType": "hail damage",
+  "urgency": "high",
+  "contact": {
+    "emails": [],
+    "phones": [],
+    "addresses": []
+  },
+  "enrichedAt": "2025-12-08T12:33:00Z"
+}

@@ -1,0 +1,5 @@
+ALTER TABLE leads ADD COLUMN price_cents INTEGER;
+ALTER TABLE leads ADD COLUMN purchased INTEGER DEFAULT 0;
+ALTER TABLE leads ADD COLUMN purchased_by TEXT;
+ALTER TABLE leads ADD COLUMN purchased_at TEXT;
+ALTER TABLE leads ADD COLUMN stripe_session_id TEXT;

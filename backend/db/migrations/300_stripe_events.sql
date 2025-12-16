@@ -1,0 +1,6 @@
+﻿CREATE TABLE IF NOT EXISTS stripe_events (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  stripe_event_id TEXT UNIQUE,
+  event_type TEXT,
+  received_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);

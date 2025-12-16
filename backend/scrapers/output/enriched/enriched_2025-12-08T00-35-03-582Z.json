@@ -1,0 +1,3258 @@
+[
+  {
+    "source": "google_places",
+    "name": "Benefit Roofing",
+    "address": "360 E 2nd St 8th Floor, Los Angeles, CA 90012, United States",
+    "rating": 5,
+    "reviews": 119,
+    "location": {
+      "lat": 34.0478914,
+      "lng": -118.2401423
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ6zsJ1zPHwoAR2F-g-USQX-E"
+  },
+  {
+    "source": "google_places",
+    "name": "All In Roofing",
+    "address": "800 S Eastman Ave, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 207,
+    "location": {
+      "lat": 34.0253631,
+      "lng": -118.1859003
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJq3f6zzwuMYQRWIH6DRkt5ls"
+  },
+  {
+    "source": "google_places",
+    "name": "Den Roofers",
+    "address": "5444 El Camino Real #576, Commerce, CA 90022, United States",
+    "rating": 5,
+    "reviews": 4,
+    "location": {
+      "lat": 34.0190573,
+      "lng": -118.152742
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJsVN0y1_PwoARiSLYPQ8BArg"
+  },
+  {
+    "source": "google_places",
+    "name": "D & J Roofing, Inc.",
+    "address": "1220 S Lyon St, Santa Ana, CA 92705, United States",
+    "rating": 3.7,
+    "reviews": 7,
+    "location": {
+      "lat": 33.7326987,
+      "lng": -117.8454187
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJt_ms8ELZ3IARa8YxXlu5j7A"
+  },
+  {
+    "source": "google_places",
+    "name": "Costar Roofing",
+    "address": "718 S Hill St, Los Angeles, CA 90014, United States",
+    "rating": 5,
+    "reviews": 56,
+    "location": {
+      "lat": 34.0452749,
+      "lng": -118.2547959
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJK8-BTM3HwoAR7k4BCYZu_Q8"
+  },
+  {
+    "source": "google_places",
+    "name": "H&N Roofs",
+    "address": "2701 E Gage Ave #418, Huntington Park, CA 90255, United States",
+    "rating": 4.8,
+    "reviews": 67,
+    "location": {
+      "lat": 33.9819484,
+      "lng": -118.2222842
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAVGvt1fJwoAR1W_IxRE40is"
+  },
+  {
+    "source": "google_places",
+    "name": "Francisco's Roofing Inc.",
+    "address": "124 E Avenue 40, Los Angeles, CA 90031, United States",
+    "rating": 4.9,
+    "reviews": 83,
+    "location": {
+      "lat": 34.091386,
+      "lng": -118.2097986
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "store",
+      "establishment"
+    ],
+    "place_id": "ChIJxWy1QZJLgaQRDYh9U9CSdb0"
+  },
+  {
+    "source": "google_places",
+    "name": "All Things Roofing LA",
+    "address": "3746 W 104th St, Inglewood, CA 90303, United States",
+    "rating": 4.9,
+    "reviews": 133,
+    "location": {
+      "lat": 33.941667,
+      "lng": -118.3391154
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJw9F3ERx_toYRyiEMGKL9Zow"
+  },
+  {
+    "source": "google_places",
+    "name": "Roof Pro",
+    "address": "2120 E Lambert Rd STE D, La Habra, CA 90631, United States",
+    "rating": 4.8,
+    "reviews": 148,
+    "location": {
+      "lat": 33.9241535,
+      "lng": -117.9227491
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJv8aMbBQr3YAR1nLUOl4HCqI"
+  },
+  {
+    "source": "google_places",
+    "name": "A & D Roofing Inc",
+    "address": "11622 Salinaz Dr Unit G, Garden Grove, CA 92843, United States",
+    "rating": 5,
+    "reviews": 6,
+    "location": {
+      "lat": 33.7638129,
+      "lng": -117.9269136
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJcajxjhIt3YARkRnR0FWXPEM"
+  },
+  {
+    "source": "google_places",
+    "name": "Abel Roofing Llc",
+    "address": "1243 W 60th Pl, Los Angeles, CA 90044, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 33.9852983,
+      "lng": -118.2973856
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ-2EqbqHJwoARPAYkOQYSu0Y"
+  },
+  {
+    "source": "google_places",
+    "name": "Quality Roofing Specialists",
+    "address": "2850 E 46th St Unit B, Vernon, CA 90058, United States",
+    "rating": 5,
+    "reviews": 90,
+    "location": {
+      "lat": 34.0014788,
+      "lng": -118.2176658
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJY-O0LoNSpCER8tDoaQ8hV20"
+  },
+  {
+    "source": "google_places",
+    "name": "Shingle Guard Roofs.",
+    "address": "612 W 6th St, Los Angeles, CA 90017, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 34.0482526,
+      "lng": -118.2559341
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVVVFY7THwoARHtwPb-3a3WA"
+  },
+  {
+    "source": "google_places",
+    "name": "Green Ladder Roofing and Waterproofing",
+    "address": "155 N Lake Ave Suite 800,874, Pasadena, CA 91101, United States",
+    "rating": 5,
+    "reviews": 258,
+    "location": {
+      "lat": 34.1484762,
+      "lng": -118.1328735
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ8cEFTPnDwoARJdbhr3wGPm4"
+  },
+  {
+    "source": "google_places",
+    "name": "TopShield Roofing Co,",
+    "address": "437 S Los Angeles St, Los Angeles, CA 90013, United States",
+    "rating": 5,
+    "reviews": 4,
+    "location": {
+      "lat": 34.0466642,
+      "lng": -118.2473406
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJczy7Z0jHwoARp9nVSRTt1jg"
+  },
+  {
+    "source": "google_places",
+    "name": "Kayhan's Roofing",
+    "address": "1010 Wilshire Blvd, Los Angeles, CA 90017, United States",
+    "rating": 5,
+    "reviews": 34,
+    "location": {
+      "lat": 34.0515795,
+      "lng": -118.2623011
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJlWQxyXMhpAgRjkL51uYN3Uw"
+  },
+  {
+    "source": "google_places",
+    "name": "Royal Roofing Company",
+    "address": "6831 Suva St, Bell Gardens, CA 90201, United States",
+    "rating": 4.6,
+    "reviews": 93,
+    "location": {
+      "lat": 33.967417,
+      "lng": -118.1399491
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJrQ88WNHNwoARV0Mb-Aswfjk"
+  },
+  {
+    "source": "google_places",
+    "name": "Power Roofing",
+    "address": "950 S Fairfax Ave Suite 238, Los Angeles, CA 90036, United States",
+    "rating": 5,
+    "reviews": 44,
+    "location": {
+      "lat": 34.058763,
+      "lng": -118.3627567
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJiRIgVsm5woARXWkAyHdzukI"
+  },
+  {
+    "source": "google_places",
+    "name": "Priority Roofing",
+    "address": "727 N Broadway # 209, Los Angeles, CA 90012, United States",
+    "rating": 5,
+    "reviews": 5,
+    "location": {
+      "lat": 34.0612932,
+      "lng": -118.2392311
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJbxkO9GS7woARc6X84My69_M"
+  },
+  {
+    "source": "google_places",
+    "name": "Confirmed Roofing Experts - Roofing Contractor",
+    "address": "10801 National Blvd Suite 573, Los Angeles, CA 90064, United States",
+    "rating": 5,
+    "reviews": 122,
+    "location": {
+      "lat": 34.0312037,
+      "lng": -118.4204325
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJV6zkb75Z1qMRSRe3rRevA4E"
+  },
+  {
+    "source": "google_places",
+    "name": "All In Roofing",
+    "address": "800 S Eastman Ave, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 207,
+    "location": {
+      "lat": 34.0253631,
+      "lng": -118.1859003
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJq3f6zzwuMYQRWIH6DRkt5ls"
+  },
+  {
+    "source": "google_places",
+    "name": "Benefit Roofing",
+    "address": "360 E 2nd St 8th Floor, Los Angeles, CA 90012, United States",
+    "rating": 5,
+    "reviews": 119,
+    "location": {
+      "lat": 34.0478914,
+      "lng": -118.2401423
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ6zsJ1zPHwoAR2F-g-USQX-E"
+  },
+  {
+    "source": "google_places",
+    "name": "Quality Roofing Specialists",
+    "address": "2850 E 46th St Unit B, Vernon, CA 90058, United States",
+    "rating": 5,
+    "reviews": 90,
+    "location": {
+      "lat": 34.0014788,
+      "lng": -118.2176658
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJY-O0LoNSpCER8tDoaQ8hV20"
+  },
+  {
+    "source": "google_places",
+    "name": "H&N Roofs",
+    "address": "2701 E Gage Ave #418, Huntington Park, CA 90255, United States",
+    "rating": 4.8,
+    "reviews": 67,
+    "location": {
+      "lat": 33.9819484,
+      "lng": -118.2222842
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAVGvt1fJwoAR1W_IxRE40is"
+  },
+  {
+    "source": "google_places",
+    "name": "Costar Roofing",
+    "address": "718 S Hill St, Los Angeles, CA 90014, United States",
+    "rating": 5,
+    "reviews": 56,
+    "location": {
+      "lat": 34.0452749,
+      "lng": -118.2547959
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJK8-BTM3HwoAR7k4BCYZu_Q8"
+  },
+  {
+    "source": "google_places",
+    "name": "The Local Roofers Builder",
+    "address": "446 S Curson Ave, Los Angeles, CA 90036, United States",
+    "rating": 5,
+    "reviews": 62,
+    "location": {
+      "lat": 34.0668904,
+      "lng": -118.3562919
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJA9TVK6K5woARu22MWHn-UtA"
+  },
+  {
+    "source": "google_places",
+    "name": "Evo Roof Repair Los Angeles",
+    "address": "453 S Spring St suite 1935, Los Angeles, CA 90013, United States",
+    "rating": 5,
+    "reviews": 11,
+    "location": {
+      "lat": 34.047787,
+      "lng": -118.2495256
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJHSWxKaXHwoARKUdeej1rbS8"
+  },
+  {
+    "source": "google_places",
+    "name": "All-Weather Roofing",
+    "address": "2633 1/2 E Cesar E Chavez Ave, Los Angeles, CA 90033, United States",
+    "rating": 5,
+    "reviews": 4,
+    "location": {
+      "lat": 34.0453573,
+      "lng": -118.2041953
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAymgJZPBwoARBAZ16bRUIKg"
+  },
+  {
+    "source": "google_places",
+    "name": "JM Roofing 3rd Generation",
+    "address": "1242 E 59th St, Los Angeles, CA 90001, United States",
+    "rating": 4.9,
+    "reviews": 42,
+    "location": {
+      "lat": 33.9867965,
+      "lng": -118.2525938
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ52ScAq3JwoAR4Y6YecZSTrw"
+  },
+  {
+    "source": "google_places",
+    "name": "Confirmed Roofing Experts - Roofing Contractor",
+    "address": "10801 National Blvd Suite 573, Los Angeles, CA 90064, United States",
+    "rating": 5,
+    "reviews": 122,
+    "location": {
+      "lat": 34.0312037,
+      "lng": -118.4204325
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJV6zkb75Z1qMRSRe3rRevA4E"
+  },
+  {
+    "source": "google_places",
+    "name": "A&M Roofing",
+    "address": "2609 Huron St, Los Angeles, CA 90065, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 34.084938,
+      "lng": -118.223146
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJH8GgNWLHwoARttA3xYJfzvI"
+  },
+  {
+    "source": "google_places",
+    "name": "MetroHome Roof Hub",
+    "address": "326 E 12th St, Los Angeles, CA 90015, United States",
+    "rating": 5,
+    "reviews": 5,
+    "location": {
+      "lat": 34.0357755,
+      "lng": -118.2567393
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJyZlO5-fHwoARE-i4hAdmHMQ"
+  },
+  {
+    "source": "google_places",
+    "name": "Specialist Roofing & Repair",
+    "address": "1061 N Victory Pl, Burbank, CA 91502, United States",
+    "rating": 4.9,
+    "reviews": 157,
+    "location": {
+      "lat": 34.1864751,
+      "lng": -118.3232596
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJiXCJmpKZwoARGq1dcWhrv08"
+  },
+  {
+    "source": "google_places",
+    "name": "Francisco's Roofing Inc.",
+    "address": "124 E Avenue 40, Los Angeles, CA 90031, United States",
+    "rating": 4.9,
+    "reviews": 83,
+    "location": {
+      "lat": 34.091386,
+      "lng": -118.2097986
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJxWy1QZJLgaQRDYh9U9CSdb0"
+  },
+  {
+    "source": "google_places",
+    "name": "Los Angeles Roofing.",
+    "address": "3181 E 12th St, Los Angeles, CA 90023, United States",
+    "rating": 4.1,
+    "reviews": 18,
+    "location": {
+      "lat": 34.018163,
+      "lng": -118.2105988
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJIzAia8fOwoARB-9lrKqtR5o"
+  },
+  {
+    "source": "google_places",
+    "name": "All Things Roofing LA",
+    "address": "3746 W 104th St, Inglewood, CA 90303, United States",
+    "rating": 4.9,
+    "reviews": 133,
+    "location": {
+      "lat": 33.941667,
+      "lng": -118.3391154
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJw9F3ERx_toYRyiEMGKL9Zow"
+  },
+  {
+    "source": "google_places",
+    "name": "AMC Lions Roofing",
+    "address": "7104 Crafton Ave, Bell, CA 90201, United States",
+    "rating": 5,
+    "reviews": 17,
+    "location": {
+      "lat": 33.9695947,
+      "lng": -118.1747161
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJeQIBT4tdFW8RSjzq8fzlRsQ"
+  },
+  {
+    "source": "google_places",
+    "name": "Family Roofing Inc.",
+    "address": "1444 N Poinsettia Pl Unit 219, Los Angeles, CA 90046, United States",
+    "rating": 5,
+    "reviews": 47,
+    "location": {
+      "lat": 34.097147,
+      "lng": -118.3481469
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJn77tupFzU4IRPPP9Avn8z8A"
+  },
+  {
+    "source": "google_places",
+    "name": "Woody's Roofing",
+    "address": "1415 Monterey Rd #110, South Pasadena, CA 91030, United States",
+    "rating": 4.9,
+    "reviews": 179,
+    "location": {
+      "lat": 34.1118215,
+      "lng": -118.1523824
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJg0wuceDFwoAR0Dj0DlDO9bE"
+  },
+  {
+    "source": "google_places",
+    "name": "American Roofing CA LLC",
+    "address": "1139 E Pico Blvd, Los Angeles, CA 90021, United States",
+    "rating": 5,
+    "reviews": 11,
+    "location": {
+      "lat": 34.0300429,
+      "lng": -118.2469026
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJISTlLz4r-S4RN2x94YlUtZ4"
+  },
+  {
+    "source": "google_places",
+    "name": "All In Roofing",
+    "address": "800 S Eastman Ave, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 207,
+    "location": {
+      "lat": 34.0253631,
+      "lng": -118.1859003
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJq3f6zzwuMYQRWIH6DRkt5ls"
+  },
+  {
+    "source": "google_places",
+    "name": "Benefit Roofing",
+    "address": "360 E 2nd St 8th Floor, Los Angeles, CA 90012, United States",
+    "rating": 5,
+    "reviews": 119,
+    "location": {
+      "lat": 34.0478914,
+      "lng": -118.2401423
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ6zsJ1zPHwoAR2F-g-USQX-E"
+  },
+  {
+    "source": "google_places",
+    "name": "The Local Roofers Builder",
+    "address": "446 S Curson Ave, Los Angeles, CA 90036, United States",
+    "rating": 5,
+    "reviews": 62,
+    "location": {
+      "lat": 34.0668904,
+      "lng": -118.3562919
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJA9TVK6K5woARu22MWHn-UtA"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roof Masters Culver City",
+    "address": "11250 Playa St #33, Culver City, CA 90230, United States",
+    "rating": 5,
+    "reviews": 13,
+    "location": {
+      "lat": 33.9904726,
+      "lng": -118.3903982
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ8_qVNmu5woARgnLhwuAu8-4"
+  },
+  {
+    "source": "google_places",
+    "name": "Best Team Roofing & Exteriors",
+    "address": "155 Occidental Blvd #228, Los Angeles, CA 90026, United States",
+    "rating": 4.9,
+    "reviews": 69,
+    "location": {
+      "lat": 34.0720922,
+      "lng": -118.2792019
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJmRvpZerHwoARt3jAUhylUDk"
+  },
+  {
+    "source": "google_places",
+    "name": "Quality Roofing Specialists",
+    "address": "2850 E 46th St Unit B, Vernon, CA 90058, United States",
+    "rating": 5,
+    "reviews": 90,
+    "location": {
+      "lat": 34.0014788,
+      "lng": -118.2176658
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJY-O0LoNSpCER8tDoaQ8hV20"
+  },
+  {
+    "source": "google_places",
+    "name": "H&N Roofs",
+    "address": "2701 E Gage Ave #418, Huntington Park, CA 90255, United States",
+    "rating": 4.8,
+    "reviews": 67,
+    "location": {
+      "lat": 33.9819484,
+      "lng": -118.2222842
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAVGvt1fJwoAR1W_IxRE40is"
+  },
+  {
+    "source": "google_places",
+    "name": "American Roofing CA LLC",
+    "address": "1139 E Pico Blvd, Los Angeles, CA 90021, United States",
+    "rating": 5,
+    "reviews": 11,
+    "location": {
+      "lat": 34.0300429,
+      "lng": -118.2469026
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJISTlLz4r-S4RN2x94YlUtZ4"
+  },
+  {
+    "source": "google_places",
+    "name": "All Things Roofing LA",
+    "address": "3746 W 104th St, Inglewood, CA 90303, United States",
+    "rating": 4.9,
+    "reviews": 133,
+    "location": {
+      "lat": 33.941667,
+      "lng": -118.3391154
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJw9F3ERx_toYRyiEMGKL9Zow"
+  },
+  {
+    "source": "google_places",
+    "name": "Skyline Roof Solutions Hub",
+    "address": "1400 1/2 E 62nd St, Los Angeles, CA 90001, United States",
+    "rating": 5,
+    "reviews": 7,
+    "location": {
+      "lat": 33.9830385,
+      "lng": -118.2496722
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJTXJhY8LJwoARc7VmYklNmmc"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roof Masters",
+    "address": "730 Arizona Ave unit 236, Santa Monica, CA 90401, United States",
+    "rating": 4.1,
+    "reviews": 16,
+    "location": {
+      "lat": 34.0206134,
+      "lng": -118.4929599
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ86ejws6kwoAR3m_CJEPeUCI"
+  },
+  {
+    "source": "google_places",
+    "name": "JM Roofing 3rd Generation",
+    "address": "1242 E 59th St, Los Angeles, CA 90001, United States",
+    "rating": 4.9,
+    "reviews": 42,
+    "location": {
+      "lat": 33.9867965,
+      "lng": -118.2525938
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ52ScAq3JwoAR4Y6YecZSTrw"
+  },
+  {
+    "source": "google_places",
+    "name": "Quality Roofing Specialists",
+    "address": "1444 N Poinsettia Pl Unit 308, Los Angeles, CA 90046, United States",
+    "rating": 5,
+    "reviews": 90,
+    "location": {
+      "lat": 34.097147,
+      "lng": -118.3481469
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJuebO04MknGwRaxUUEfK_JmI"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roofing Contractors Pros",
+    "address": "1032 Crenshaw Blvd Suite C, Los Angeles, CA 90019, United States",
+    "rating": 4.6,
+    "reviews": 34,
+    "location": {
+      "lat": 34.0533932,
+      "lng": -118.3230625
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ25oXDdC5woARnlPJyfxf44k"
+  },
+  {
+    "source": "google_places",
+    "name": "Metal Roofing Los Angeles",
+    "address": "1225 Cypress Ave Ste 3 #V119, Los Angeles, CA 90065, United States",
+    "rating": 4.9,
+    "reviews": 60,
+    "location": {
+      "lat": 34.0958769,
+      "lng": -118.228311
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJf1GVY_bHwoARnfvhvLKgl4Y"
+  },
+  {
+    "source": "google_places",
+    "name": "Kayhan's Roofing",
+    "address": "1010 Wilshire Blvd, Los Angeles, CA 90017, United States",
+    "rating": 5,
+    "reviews": 34,
+    "location": {
+      "lat": 34.0515795,
+      "lng": -118.2623011
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJlWQxyXMhpAgRjkL51uYN3Uw"
+  },
+  {
+    "source": "google_places",
+    "name": "Hann Roofing",
+    "address": "207 N Victory Blvd Suite L, Burbank, CA 91502, United States",
+    "rating": 5,
+    "reviews": 42,
+    "location": {
+      "lat": 34.1749855,
+      "lng": -118.3175699
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJr9M9hfSVwoARDV4-fMrcTAQ"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roofing Masters",
+    "address": "144 E 8th St c12, Los Angeles, CA 90021, United States",
+    "rating": 5,
+    "reviews": 7,
+    "location": {
+      "lat": 34.042141,
+      "lng": -118.2527725
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJCbwdWNDHwoARYQLxEmx9aQM"
+  },
+  {
+    "source": "google_places",
+    "name": "Superman Roofing LA 엘에이 루핑.",
+    "address": "4100 W Pico Blvd #3, Los Angeles, CA 90019, United States",
+    "rating": 5,
+    "reviews": 14,
+    "location": {
+      "lat": 34.0472586,
+      "lng": -118.3250312
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "lodging",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJdVk34i_grCERKoHrPvcus1s"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roofing Contractors",
+    "address": "320 N Gardner St, Los Angeles, CA 90036, United States",
+    "rating": 4.8,
+    "reviews": 51,
+    "location": {
+      "lat": 34.0768282,
+      "lng": -118.3529899
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJBV_118u5woARwjDvwy10gHg"
+  },
+  {
+    "source": "google_places",
+    "name": "All In Roofing",
+    "address": "800 S Eastman Ave, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 207,
+    "location": {
+      "lat": 34.0253631,
+      "lng": -118.1859003
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJq3f6zzwuMYQRWIH6DRkt5ls"
+  },
+  {
+    "source": "google_places",
+    "name": "Benefit Roofing",
+    "address": "360 E 2nd St 8th Floor, Los Angeles, CA 90012, United States",
+    "rating": 5,
+    "reviews": 119,
+    "location": {
+      "lat": 34.0478914,
+      "lng": -118.2401423
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ6zsJ1zPHwoAR2F-g-USQX-E"
+  },
+  {
+    "source": "google_places",
+    "name": "The Local Roofers Builder",
+    "address": "446 S Curson Ave, Los Angeles, CA 90036, United States",
+    "rating": 5,
+    "reviews": 62,
+    "location": {
+      "lat": 34.0668904,
+      "lng": -118.3562919
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJA9TVK6K5woARu22MWHn-UtA"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roof Masters Culver City",
+    "address": "11250 Playa St #33, Culver City, CA 90230, United States",
+    "rating": 5,
+    "reviews": 13,
+    "location": {
+      "lat": 33.9904726,
+      "lng": -118.3903982
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ8_qVNmu5woARgnLhwuAu8-4"
+  },
+  {
+    "source": "google_places",
+    "name": "Best Team Roofing & Exteriors",
+    "address": "155 Occidental Blvd #228, Los Angeles, CA 90026, United States",
+    "rating": 4.9,
+    "reviews": 69,
+    "location": {
+      "lat": 34.0720922,
+      "lng": -118.2792019
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJmRvpZerHwoARt3jAUhylUDk"
+  },
+  {
+    "source": "google_places",
+    "name": "Quality Roofing Specialists",
+    "address": "2850 E 46th St Unit B, Vernon, CA 90058, United States",
+    "rating": 5,
+    "reviews": 90,
+    "location": {
+      "lat": 34.0014788,
+      "lng": -118.2176658
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJY-O0LoNSpCER8tDoaQ8hV20"
+  },
+  {
+    "source": "google_places",
+    "name": "H&N Roofs",
+    "address": "2701 E Gage Ave #418, Huntington Park, CA 90255, United States",
+    "rating": 4.8,
+    "reviews": 67,
+    "location": {
+      "lat": 33.9819484,
+      "lng": -118.2222842
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAVGvt1fJwoAR1W_IxRE40is"
+  },
+  {
+    "source": "google_places",
+    "name": "American Roofing CA LLC",
+    "address": "1139 E Pico Blvd, Los Angeles, CA 90021, United States",
+    "rating": 5,
+    "reviews": 11,
+    "location": {
+      "lat": 34.0300429,
+      "lng": -118.2469026
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJISTlLz4r-S4RN2x94YlUtZ4"
+  },
+  {
+    "source": "google_places",
+    "name": "All Things Roofing LA",
+    "address": "3746 W 104th St, Inglewood, CA 90303, United States",
+    "rating": 4.9,
+    "reviews": 133,
+    "location": {
+      "lat": 33.941667,
+      "lng": -118.3391154
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJw9F3ERx_toYRyiEMGKL9Zow"
+  },
+  {
+    "source": "google_places",
+    "name": "Skyline Roof Solutions Hub",
+    "address": "1400 1/2 E 62nd St, Los Angeles, CA 90001, United States",
+    "rating": 5,
+    "reviews": 7,
+    "location": {
+      "lat": 33.9830385,
+      "lng": -118.2496722
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJTXJhY8LJwoARc7VmYklNmmc"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roof Masters",
+    "address": "730 Arizona Ave unit 236, Santa Monica, CA 90401, United States",
+    "rating": 4.1,
+    "reviews": 16,
+    "location": {
+      "lat": 34.0206134,
+      "lng": -118.4929599
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ86ejws6kwoAR3m_CJEPeUCI"
+  },
+  {
+    "source": "google_places",
+    "name": "JM Roofing 3rd Generation",
+    "address": "1242 E 59th St, Los Angeles, CA 90001, United States",
+    "rating": 4.9,
+    "reviews": 42,
+    "location": {
+      "lat": 33.9867965,
+      "lng": -118.2525938
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ52ScAq3JwoAR4Y6YecZSTrw"
+  },
+  {
+    "source": "google_places",
+    "name": "Quality Roofing Specialists",
+    "address": "1444 N Poinsettia Pl Unit 308, Los Angeles, CA 90046, United States",
+    "rating": 5,
+    "reviews": 90,
+    "location": {
+      "lat": 34.097147,
+      "lng": -118.3481469
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJuebO04MknGwRaxUUEfK_JmI"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roofing Contractors Pros",
+    "address": "1032 Crenshaw Blvd Suite C, Los Angeles, CA 90019, United States",
+    "rating": 4.6,
+    "reviews": 34,
+    "location": {
+      "lat": 34.0533932,
+      "lng": -118.3230625
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ25oXDdC5woARnlPJyfxf44k"
+  },
+  {
+    "source": "google_places",
+    "name": "Metal Roofing Los Angeles",
+    "address": "1225 Cypress Ave Ste 3 #V119, Los Angeles, CA 90065, United States",
+    "rating": 4.9,
+    "reviews": 60,
+    "location": {
+      "lat": 34.0958769,
+      "lng": -118.228311
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJf1GVY_bHwoARnfvhvLKgl4Y"
+  },
+  {
+    "source": "google_places",
+    "name": "Kayhan's Roofing",
+    "address": "1010 Wilshire Blvd, Los Angeles, CA 90017, United States",
+    "rating": 5,
+    "reviews": 34,
+    "location": {
+      "lat": 34.0515795,
+      "lng": -118.2623011
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJlWQxyXMhpAgRjkL51uYN3Uw"
+  },
+  {
+    "source": "google_places",
+    "name": "Hann Roofing",
+    "address": "207 N Victory Blvd Suite L, Burbank, CA 91502, United States",
+    "rating": 5,
+    "reviews": 42,
+    "location": {
+      "lat": 34.1749855,
+      "lng": -118.3175699
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJr9M9hfSVwoARDV4-fMrcTAQ"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roofing Masters",
+    "address": "144 E 8th St c12, Los Angeles, CA 90021, United States",
+    "rating": 5,
+    "reviews": 7,
+    "location": {
+      "lat": 34.042141,
+      "lng": -118.2527725
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJCbwdWNDHwoARYQLxEmx9aQM"
+  },
+  {
+    "source": "google_places",
+    "name": "Superman Roofing LA 엘에이 루핑.",
+    "address": "4100 W Pico Blvd #3, Los Angeles, CA 90019, United States",
+    "rating": 5,
+    "reviews": 14,
+    "location": {
+      "lat": 34.0472586,
+      "lng": -118.3250312
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "lodging",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJdVk34i_grCERKoHrPvcus1s"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roofing Contractors",
+    "address": "320 N Gardner St, Los Angeles, CA 90036, United States",
+    "rating": 4.8,
+    "reviews": 51,
+    "location": {
+      "lat": 34.0768282,
+      "lng": -118.3529899
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJBV_118u5woARwjDvwy10gHg"
+  },
+  {
+    "source": "google_places",
+    "name": "All In Roofing",
+    "address": "800 S Eastman Ave, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 207,
+    "location": {
+      "lat": 34.0253631,
+      "lng": -118.1859003
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJq3f6zzwuMYQRWIH6DRkt5ls"
+  },
+  {
+    "source": "google_places",
+    "name": "Benefit Roofing",
+    "address": "360 E 2nd St 8th Floor, Los Angeles, CA 90012, United States",
+    "rating": 5,
+    "reviews": 119,
+    "location": {
+      "lat": 34.0478914,
+      "lng": -118.2401423
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ6zsJ1zPHwoAR2F-g-USQX-E"
+  },
+  {
+    "source": "google_places",
+    "name": "Quality Roofing Specialists",
+    "address": "2850 E 46th St Unit B, Vernon, CA 90058, United States",
+    "rating": 5,
+    "reviews": 90,
+    "location": {
+      "lat": 34.0014788,
+      "lng": -118.2176658
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJY-O0LoNSpCER8tDoaQ8hV20"
+  },
+  {
+    "source": "google_places",
+    "name": "H&N Roofs",
+    "address": "2701 E Gage Ave #418, Huntington Park, CA 90255, United States",
+    "rating": 4.8,
+    "reviews": 67,
+    "location": {
+      "lat": 33.9819484,
+      "lng": -118.2222842
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAVGvt1fJwoAR1W_IxRE40is"
+  },
+  {
+    "source": "google_places",
+    "name": "Costar Roofing",
+    "address": "718 S Hill St, Los Angeles, CA 90014, United States",
+    "rating": 5,
+    "reviews": 56,
+    "location": {
+      "lat": 34.0452749,
+      "lng": -118.2547959
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJK8-BTM3HwoAR7k4BCYZu_Q8"
+  },
+  {
+    "source": "google_places",
+    "name": "The Local Roofers Builder",
+    "address": "446 S Curson Ave, Los Angeles, CA 90036, United States",
+    "rating": 5,
+    "reviews": 62,
+    "location": {
+      "lat": 34.0668904,
+      "lng": -118.3562919
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJA9TVK6K5woARu22MWHn-UtA"
+  },
+  {
+    "source": "google_places",
+    "name": "Evo Roof Repair Los Angeles",
+    "address": "453 S Spring St suite 1935, Los Angeles, CA 90013, United States",
+    "rating": 5,
+    "reviews": 11,
+    "location": {
+      "lat": 34.047787,
+      "lng": -118.2495256
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJHSWxKaXHwoARKUdeej1rbS8"
+  },
+  {
+    "source": "google_places",
+    "name": "All-Weather Roofing",
+    "address": "2633 1/2 E Cesar E Chavez Ave, Los Angeles, CA 90033, United States",
+    "rating": 5,
+    "reviews": 4,
+    "location": {
+      "lat": 34.0453573,
+      "lng": -118.2041953
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAymgJZPBwoARBAZ16bRUIKg"
+  },
+  {
+    "source": "google_places",
+    "name": "JM Roofing 3rd Generation",
+    "address": "1242 E 59th St, Los Angeles, CA 90001, United States",
+    "rating": 4.9,
+    "reviews": 42,
+    "location": {
+      "lat": 33.9867965,
+      "lng": -118.2525938
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ52ScAq3JwoAR4Y6YecZSTrw"
+  },
+  {
+    "source": "google_places",
+    "name": "Confirmed Roofing Experts - Roofing Contractor",
+    "address": "10801 National Blvd Suite 573, Los Angeles, CA 90064, United States",
+    "rating": 5,
+    "reviews": 122,
+    "location": {
+      "lat": 34.0312037,
+      "lng": -118.4204325
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJV6zkb75Z1qMRSRe3rRevA4E"
+  },
+  {
+    "source": "google_places",
+    "name": "A&M Roofing",
+    "address": "2609 Huron St, Los Angeles, CA 90065, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 34.084938,
+      "lng": -118.223146
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJH8GgNWLHwoARttA3xYJfzvI"
+  },
+  {
+    "source": "google_places",
+    "name": "MetroHome Roof Hub",
+    "address": "326 E 12th St, Los Angeles, CA 90015, United States",
+    "rating": 5,
+    "reviews": 5,
+    "location": {
+      "lat": 34.0357755,
+      "lng": -118.2567393
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJyZlO5-fHwoARE-i4hAdmHMQ"
+  },
+  {
+    "source": "google_places",
+    "name": "Specialist Roofing & Repair",
+    "address": "1061 N Victory Pl, Burbank, CA 91502, United States",
+    "rating": 4.9,
+    "reviews": 157,
+    "location": {
+      "lat": 34.1864751,
+      "lng": -118.3232596
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJiXCJmpKZwoARGq1dcWhrv08"
+  },
+  {
+    "source": "google_places",
+    "name": "Francisco's Roofing Inc.",
+    "address": "124 E Avenue 40, Los Angeles, CA 90031, United States",
+    "rating": 4.9,
+    "reviews": 83,
+    "location": {
+      "lat": 34.091386,
+      "lng": -118.2097986
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "store",
+      "establishment"
+    ],
+    "place_id": "ChIJxWy1QZJLgaQRDYh9U9CSdb0"
+  },
+  {
+    "source": "google_places",
+    "name": "Los Angeles Roofing.",
+    "address": "3181 E 12th St, Los Angeles, CA 90023, United States",
+    "rating": 4.1,
+    "reviews": 18,
+    "location": {
+      "lat": 34.018163,
+      "lng": -118.2105988
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJIzAia8fOwoARB-9lrKqtR5o"
+  },
+  {
+    "source": "google_places",
+    "name": "All Things Roofing LA",
+    "address": "3746 W 104th St, Inglewood, CA 90303, United States",
+    "rating": 4.9,
+    "reviews": 133,
+    "location": {
+      "lat": 33.941667,
+      "lng": -118.3391154
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJw9F3ERx_toYRyiEMGKL9Zow"
+  },
+  {
+    "source": "google_places",
+    "name": "AMC Lions Roofing",
+    "address": "7104 Crafton Ave, Bell, CA 90201, United States",
+    "rating": 5,
+    "reviews": 17,
+    "location": {
+      "lat": 33.9695947,
+      "lng": -118.1747161
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJeQIBT4tdFW8RSjzq8fzlRsQ"
+  },
+  {
+    "source": "google_places",
+    "name": "Family Roofing Inc.",
+    "address": "1444 N Poinsettia Pl Unit 219, Los Angeles, CA 90046, United States",
+    "rating": 5,
+    "reviews": 47,
+    "location": {
+      "lat": 34.097147,
+      "lng": -118.3481469
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJn77tupFzU4IRPPP9Avn8z8A"
+  },
+  {
+    "source": "google_places",
+    "name": "Woody's Roofing",
+    "address": "1415 Monterey Rd #110, South Pasadena, CA 91030, United States",
+    "rating": 4.9,
+    "reviews": 179,
+    "location": {
+      "lat": 34.1118215,
+      "lng": -118.1523824
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJg0wuceDFwoAR0Dj0DlDO9bE"
+  },
+  {
+    "source": "google_places",
+    "name": "American Roofing CA LLC",
+    "address": "1139 E Pico Blvd, Los Angeles, CA 90021, United States",
+    "rating": 5,
+    "reviews": 11,
+    "location": {
+      "lat": 34.0300429,
+      "lng": -118.2469026
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJISTlLz4r-S4RN2x94YlUtZ4"
+  },
+  {
+    "source": "google_places",
+    "name": "All In Roofing",
+    "address": "800 S Eastman Ave, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 207,
+    "location": {
+      "lat": 34.0253631,
+      "lng": -118.1859003
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJq3f6zzwuMYQRWIH6DRkt5ls"
+  },
+  {
+    "source": "google_places",
+    "name": "Master Roofing S",
+    "address": "3408 E Olympic Blvd, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 34.0184808,
+      "lng": -118.204662
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJLTvq3krPwoAReuQliSRNavo"
+  },
+  {
+    "source": "google_places",
+    "name": "H&N Roofs",
+    "address": "2701 E Gage Ave #418, Huntington Park, CA 90255, United States",
+    "rating": 4.8,
+    "reviews": 67,
+    "location": {
+      "lat": 33.9819484,
+      "lng": -118.2222842
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAVGvt1fJwoAR1W_IxRE40is"
+  },
+  {
+    "source": "google_places",
+    "name": "Los Angeles State Roofing S.",
+    "address": "6417 S Western Ave, Los Angeles, CA 90047, United States",
+    "rating": 4.6,
+    "reviews": 9,
+    "location": {
+      "lat": 33.9809303,
+      "lng": -118.3093091
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ_08hyfq3woARzHfRT_wcTu4"
+  },
+  {
+    "source": "google_places",
+    "name": "Quality Roofing Specialists",
+    "address": "2850 E 46th St Unit B, Vernon, CA 90058, United States",
+    "rating": 5,
+    "reviews": 90,
+    "location": {
+      "lat": 34.0014788,
+      "lng": -118.2176658
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJY-O0LoNSpCER8tDoaQ8hV20"
+  },
+  {
+    "source": "google_places",
+    "name": "A & S Roofing Contractors",
+    "address": "990 Town Center Dr Suite #A1, La Cañada Flintridge, CA 91011, United States",
+    "rating": 4.6,
+    "reviews": 10,
+    "location": {
+      "lat": 34.2048937,
+      "lng": -118.1998907
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJt55TScDpwoARTFXW2Hvbbf8"
+  },
+  {
+    "source": "google_places",
+    "name": "J & S Roofing",
+    "address": "22816 Mariposa Ave, Torrance, CA 90502, United States",
+    "rating": 5,
+    "reviews": 4,
+    "location": {
+      "lat": 33.818456,
+      "lng": -118.2968737
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJA8OmLn013YAR-8C5YnG2Jwc"
+  },
+  {
+    "source": "google_places",
+    "name": "Commerce Roofing Company",
+    "address": "5834 Bartmus St, Commerce, CA 90040, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 34.0015107,
+      "lng": -118.151395
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZxrLBh3PwoARbmycMGpHLmo"
+  },
+  {
+    "source": "google_places",
+    "name": "Shingle Guard Roofs.",
+    "address": "612 W 6th St, Los Angeles, CA 90017, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 34.0482526,
+      "lng": -118.2559341
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVVVFY7THwoARHtwPb-3a3WA"
+  },
+  {
+    "source": "google_places",
+    "name": "A&M Roofing",
+    "address": "2609 Huron St, Los Angeles, CA 90065, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 34.084938,
+      "lng": -118.223146
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJH8GgNWLHwoARttA3xYJfzvI"
+  },
+  {
+    "source": "google_places",
+    "name": "Los Angeles Roofing Pros S",
+    "address": "11501 Exposition Blvd a, Los Angeles, CA 90064, United States",
+    "rating": 5,
+    "reviews": 3,
+    "location": {
+      "lat": 34.0334488,
+      "lng": -118.4426487
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJsaFbd1C7woARFCGi4580cSY"
+  },
+  {
+    "source": "google_places",
+    "name": "Hector's Roofing Quality Work",
+    "address": "13629 Rancho Camino Dr, Paramount, CA 90723, United States",
+    "rating": 5,
+    "reviews": 14,
+    "location": {
+      "lat": 33.9146996,
+      "lng": -118.1768346
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ_8p-W6vNwoARg25xZ31d1FQ"
+  },
+  {
+    "source": "google_places",
+    "name": "Skyline Roof Solutions Hub",
+    "address": "1400 1/2 E 62nd St, Los Angeles, CA 90001, United States",
+    "rating": 5,
+    "reviews": 7,
+    "location": {
+      "lat": 33.9830385,
+      "lng": -118.2496722
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJTXJhY8LJwoARc7VmYklNmmc"
+  },
+  {
+    "source": "google_places",
+    "name": "JM Roofing 3rd Generation",
+    "address": "1242 E 59th St, Los Angeles, CA 90001, United States",
+    "rating": 4.9,
+    "reviews": 42,
+    "location": {
+      "lat": 33.9867965,
+      "lng": -118.2525938
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ52ScAq3JwoAR4Y6YecZSTrw"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roofing Materials Inc",
+    "address": "112 W Jefferson Blvd, Los Angeles, CA 90007, United States",
+    "rating": 4.6,
+    "reviews": 112,
+    "location": {
+      "lat": 34.0187851,
+      "lng": -118.2732557
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ-ejEeXXIwoARmrYzuIJ-rRk"
+  },
+  {
+    "source": "google_places",
+    "name": "Los Angeles Roofing Solutions",
+    "address": "1831 E Olympic Blvd, Los Angeles, CA 90021, United States",
+    "rating": 5,
+    "reviews": 9,
+    "location": {
+      "lat": 34.0275,
+      "lng": -118.23808
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJRTKO89DPwoARQ158QwYQYlI"
+  },
+  {
+    "source": "google_places",
+    "name": "Diamond Top Roofing Supply",
+    "address": "15211 Atlantic Ave, East Compton, CA 90221, United States",
+    "rating": 5,
+    "reviews": 4,
+    "location": {
+      "lat": 33.894794,
+      "lng": -118.1940871
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJHckdjybNwoARRd8HDJ44mSs"
+  },
+  {
+    "source": "google_places",
+    "name": "Specialist Roofing & Repair",
+    "address": "1061 N Victory Pl, Burbank, CA 91502, United States",
+    "rating": 4.9,
+    "reviews": 157,
+    "location": {
+      "lat": 34.1864751,
+      "lng": -118.3232596
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJiXCJmpKZwoARGq1dcWhrv08"
+  },
+  {
+    "source": "google_places",
+    "name": "Gonzalez Roofing INC",
+    "address": "600 S Locust Cir, Compton, CA 90221, United States",
+    "rating": 4.8,
+    "reviews": 30,
+    "location": {
+      "lat": 33.8916331,
+      "lng": -118.2002791
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJIZLHgaHMwoAR6UDrLUA61Zg"
+  },
+  {
+    "source": "google_places",
+    "name": "All Things Roofing LA",
+    "address": "3746 W 104th St, Inglewood, CA 90303, United States",
+    "rating": 4.9,
+    "reviews": 133,
+    "location": {
+      "lat": 33.941667,
+      "lng": -118.3391154
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJw9F3ERx_toYRyiEMGKL9Zow"
+  },
+  {
+    "source": "google_places",
+    "name": "All In Roofing",
+    "address": "800 S Eastman Ave, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 207,
+    "location": {
+      "lat": 34.0253631,
+      "lng": -118.1859003
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJq3f6zzwuMYQRWIH6DRkt5ls"
+  },
+  {
+    "source": "google_places",
+    "name": "Benefit Roofing",
+    "address": "360 E 2nd St 8th Floor, Los Angeles, CA 90012, United States",
+    "rating": 5,
+    "reviews": 119,
+    "location": {
+      "lat": 34.0478914,
+      "lng": -118.2401423
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ6zsJ1zPHwoAR2F-g-USQX-E"
+  },
+  {
+    "source": "google_places",
+    "name": "H&N Roofs",
+    "address": "2701 E Gage Ave #418, Huntington Park, CA 90255, United States",
+    "rating": 4.8,
+    "reviews": 67,
+    "location": {
+      "lat": 33.9819484,
+      "lng": -118.2222842
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAVGvt1fJwoAR1W_IxRE40is"
+  },
+  {
+    "source": "google_places",
+    "name": "Costar Roofing",
+    "address": "718 S Hill St, Los Angeles, CA 90014, United States",
+    "rating": 5,
+    "reviews": 56,
+    "location": {
+      "lat": 34.0452749,
+      "lng": -118.2547959
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJK8-BTM3HwoAR7k4BCYZu_Q8"
+  },
+  {
+    "source": "google_places",
+    "name": "Quality Roofing Specialists",
+    "address": "2850 E 46th St Unit B, Vernon, CA 90058, United States",
+    "rating": 5,
+    "reviews": 90,
+    "location": {
+      "lat": 34.0014788,
+      "lng": -118.2176658
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJY-O0LoNSpCER8tDoaQ8hV20"
+  },
+  {
+    "source": "google_places",
+    "name": "Best Team Roofing & Exteriors",
+    "address": "155 Occidental Blvd #228, Los Angeles, CA 90026, United States",
+    "rating": 4.9,
+    "reviews": 69,
+    "location": {
+      "lat": 34.0720922,
+      "lng": -118.2792019
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJmRvpZerHwoARt3jAUhylUDk"
+  },
+  {
+    "source": "google_places",
+    "name": "Evo Roof Repair Los Angeles",
+    "address": "453 S Spring St suite 1935, Los Angeles, CA 90013, United States",
+    "rating": 5,
+    "reviews": 11,
+    "location": {
+      "lat": 34.047787,
+      "lng": -118.2495256
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJHSWxKaXHwoARKUdeej1rbS8"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roof Services",
+    "address": "4469 Whittier Blvd, East Los Angeles, CA 90022, United States",
+    "rating": 5,
+    "reviews": 12,
+    "location": {
+      "lat": 34.0236644,
+      "lng": -118.1717335
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJi0DFn6nPwoAR4v-nI4qQ3Cw"
+  },
+  {
+    "source": "google_places",
+    "name": "Confirmed Roofing Experts - Roofing Contractor",
+    "address": "10801 National Blvd Suite 573, Los Angeles, CA 90064, United States",
+    "rating": 5,
+    "reviews": 122,
+    "location": {
+      "lat": 34.0312037,
+      "lng": -118.4204325
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJV6zkb75Z1qMRSRe3rRevA4E"
+  },
+  {
+    "source": "google_places",
+    "name": "All-Weather Roofing",
+    "address": "2633 1/2 E Cesar E Chavez Ave, Los Angeles, CA 90033, United States",
+    "rating": 5,
+    "reviews": 4,
+    "location": {
+      "lat": 34.0453573,
+      "lng": -118.2041953
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAymgJZPBwoARBAZ16bRUIKg"
+  },
+  {
+    "source": "google_places",
+    "name": "All Things Roofing LA",
+    "address": "3746 W 104th St, Inglewood, CA 90303, United States",
+    "rating": 4.9,
+    "reviews": 133,
+    "location": {
+      "lat": 33.941667,
+      "lng": -118.3391154
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJw9F3ERx_toYRyiEMGKL9Zow"
+  },
+  {
+    "source": "google_places",
+    "name": "A&M Roofing",
+    "address": "2609 Huron St, Los Angeles, CA 90065, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 34.084938,
+      "lng": -118.223146
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJH8GgNWLHwoARttA3xYJfzvI"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roof Masters Hollywood",
+    "address": "611 S Catalina St 300 b, Los Angeles, CA 90005, United States",
+    "rating": 5,
+    "reviews": 5,
+    "location": {
+      "lat": 34.0631621,
+      "lng": -118.2957357
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJoWvVL4zHwoAR9LePtC1b0RU"
+  },
+  {
+    "source": "google_places",
+    "name": "LA COSTA ROOFING INC.",
+    "address": "4049 Via Marisol APT 226, Los Angeles, CA 90042, United States",
+    "rating": 5,
+    "reviews": 7,
+    "location": {
+      "lat": 34.0942539,
+      "lng": -118.1862199
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJJ5LZiey-w0IR2PKuvG3nZP8"
+  },
+  {
+    "source": "google_places",
+    "name": "Los Angeles Roofing.",
+    "address": "3181 E 12th St, Los Angeles, CA 90023, United States",
+    "rating": 4.1,
+    "reviews": 18,
+    "location": {
+      "lat": 34.018163,
+      "lng": -118.2105988
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJIzAia8fOwoARB-9lrKqtR5o"
+  },
+  {
+    "source": "google_places",
+    "name": "MetroHome Roof Hub",
+    "address": "326 E 12th St, Los Angeles, CA 90015, United States",
+    "rating": 5,
+    "reviews": 5,
+    "location": {
+      "lat": 34.0357755,
+      "lng": -118.2567393
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJyZlO5-fHwoARE-i4hAdmHMQ"
+  },
+  {
+    "source": "google_places",
+    "name": "Downey Roofing",
+    "address": "12151 Pangborn Ave, Downey, CA 90241, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 33.9232861,
+      "lng": -118.1139271
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJh6Fr_kDNwoARCjcer5b8hLU"
+  },
+  {
+    "source": "google_places",
+    "name": "Shingle Guard Roofs.",
+    "address": "612 W 6th St, Los Angeles, CA 90017, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 34.0482526,
+      "lng": -118.2559341
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVVVFY7THwoARHtwPb-3a3WA"
+  },
+  {
+    "source": "google_places",
+    "name": "JM Roofing 3rd Generation",
+    "address": "1242 E 59th St, Los Angeles, CA 90001, United States",
+    "rating": 4.9,
+    "reviews": 42,
+    "location": {
+      "lat": 33.9867965,
+      "lng": -118.2525938
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ52ScAq3JwoAR4Y6YecZSTrw"
+  },
+  {
+    "source": "google_places",
+    "name": "Superman Roofing LA 엘에이 루핑.",
+    "address": "4100 W Pico Blvd #3, Los Angeles, CA 90019, United States",
+    "rating": 5,
+    "reviews": 14,
+    "location": {
+      "lat": 34.0472586,
+      "lng": -118.3250312
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "lodging",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJdVk34i_grCERKoHrPvcus1s"
+  },
+  {
+    "source": "google_places",
+    "name": "Benefit Roofing",
+    "address": "360 E 2nd St 8th Floor, Los Angeles, CA 90012, United States",
+    "rating": 5,
+    "reviews": 119,
+    "location": {
+      "lat": 34.0478914,
+      "lng": -118.2401423
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ6zsJ1zPHwoAR2F-g-USQX-E"
+  },
+  {
+    "source": "google_places",
+    "name": "T & U Roofing",
+    "address": "11100 Sepulveda Blvd #528, Mission Hills, CA 91345, United States",
+    "rating": 2.3,
+    "reviews": 6,
+    "location": {
+      "lat": 34.2725514,
+      "lng": -118.4674006
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJcaZ1YGmQwoARtt5-SpBeR_g"
+  },
+  {
+    "source": "google_places",
+    "name": "All In Roofing",
+    "address": "800 S Eastman Ave, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 207,
+    "location": {
+      "lat": 34.0253631,
+      "lng": -118.1859003
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJq3f6zzwuMYQRWIH6DRkt5ls"
+  },
+  {
+    "source": "google_places",
+    "name": "Quality Roofing Specialists",
+    "address": "2850 E 46th St Unit B, Vernon, CA 90058, United States",
+    "rating": 5,
+    "reviews": 90,
+    "location": {
+      "lat": 34.0014788,
+      "lng": -118.2176658
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJY-O0LoNSpCER8tDoaQ8hV20"
+  },
+  {
+    "source": "google_places",
+    "name": "H&N Roofs",
+    "address": "2701 E Gage Ave #418, Huntington Park, CA 90255, United States",
+    "rating": 4.8,
+    "reviews": 67,
+    "location": {
+      "lat": 33.9819484,
+      "lng": -118.2222842
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAVGvt1fJwoAR1W_IxRE40is"
+  },
+  {
+    "source": "google_places",
+    "name": "JM Roofing 3rd Generation",
+    "address": "1242 E 59th St, Los Angeles, CA 90001, United States",
+    "rating": 4.9,
+    "reviews": 42,
+    "location": {
+      "lat": 33.9867965,
+      "lng": -118.2525938
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ52ScAq3JwoAR4Y6YecZSTrw"
+  },
+  {
+    "source": "google_places",
+    "name": "All-Weather Roofing",
+    "address": "2633 1/2 E Cesar E Chavez Ave, Los Angeles, CA 90033, United States",
+    "rating": 5,
+    "reviews": 4,
+    "location": {
+      "lat": 34.0453573,
+      "lng": -118.2041953
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAymgJZPBwoARBAZ16bRUIKg"
+  },
+  {
+    "source": "google_places",
+    "name": "LA COSTA ROOFING INC.",
+    "address": "4049 Via Marisol APT 226, Los Angeles, CA 90042, United States",
+    "rating": 5,
+    "reviews": 7,
+    "location": {
+      "lat": 34.0942539,
+      "lng": -118.1862199
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJJ5LZiey-w0IR2PKuvG3nZP8"
+  },
+  {
+    "source": "google_places",
+    "name": "Costar Roofing",
+    "address": "718 S Hill St, Los Angeles, CA 90014, United States",
+    "rating": 5,
+    "reviews": 56,
+    "location": {
+      "lat": 34.0452749,
+      "lng": -118.2547959
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJK8-BTM3HwoAR7k4BCYZu_Q8"
+  },
+  {
+    "source": "google_places",
+    "name": "MetroHome Roof Hub",
+    "address": "326 E 12th St, Los Angeles, CA 90015, United States",
+    "rating": 5,
+    "reviews": 5,
+    "location": {
+      "lat": 34.0357755,
+      "lng": -118.2567393
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJyZlO5-fHwoARE-i4hAdmHMQ"
+  },
+  {
+    "source": "google_places",
+    "name": "Best Team Roofing & Exteriors",
+    "address": "155 Occidental Blvd #228, Los Angeles, CA 90026, United States",
+    "rating": 4.9,
+    "reviews": 69,
+    "location": {
+      "lat": 34.0720922,
+      "lng": -118.2792019
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJmRvpZerHwoARt3jAUhylUDk"
+  },
+  {
+    "source": "google_places",
+    "name": "Shingle Guard Roofs.",
+    "address": "612 W 6th St, Los Angeles, CA 90017, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 34.0482526,
+      "lng": -118.2559341
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVVVFY7THwoARHtwPb-3a3WA"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roofing Masters",
+    "address": "144 E 8th St c12, Los Angeles, CA 90021, United States",
+    "rating": 5,
+    "reviews": 7,
+    "location": {
+      "lat": 34.042141,
+      "lng": -118.2527725
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJCbwdWNDHwoARYQLxEmx9aQM"
+  },
+  {
+    "source": "google_places",
+    "name": "Royal Roofing Company",
+    "address": "6831 Suva St, Bell Gardens, CA 90201, United States",
+    "rating": 4.6,
+    "reviews": 93,
+    "location": {
+      "lat": 33.967417,
+      "lng": -118.1399491
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJrQ88WNHNwoARV0Mb-Aswfjk"
+  },
+  {
+    "source": "google_places",
+    "name": "Metal Roofing Los Angeles",
+    "address": "1225 Cypress Ave Ste 3 #V119, Los Angeles, CA 90065, United States",
+    "rating": 4.9,
+    "reviews": 60,
+    "location": {
+      "lat": 34.0958769,
+      "lng": -118.228311
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJf1GVY_bHwoARnfvhvLKgl4Y"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roof Masters Hollywood",
+    "address": "611 S Catalina St 300 b, Los Angeles, CA 90005, United States",
+    "rating": 5,
+    "reviews": 5,
+    "location": {
+      "lat": 34.0631621,
+      "lng": -118.2957357
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJoWvVL4zHwoAR9LePtC1b0RU"
+  },
+  {
+    "source": "google_places",
+    "name": "Small Town Roofing Point",
+    "address": "134 S Savannah St, Los Angeles, CA 90033, United States",
+    "rating": 1,
+    "reviews": 1,
+    "location": {
+      "lat": 34.0397889,
+      "lng": -118.2037634
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJLTMzmrjFwoAR6PRCfAtpfck"
+  },
+  {
+    "source": "google_places",
+    "name": "Den Roofers",
+    "address": "5444 El Camino Real #576, Commerce, CA 90022, United States",
+    "rating": 5,
+    "reviews": 4,
+    "location": {
+      "lat": 34.0190573,
+      "lng": -118.152742
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJsVN0y1_PwoARiSLYPQ8BArg"
+  },
+  {
+    "source": "google_places",
+    "name": "Top Quantum Edge Roofing",
+    "address": "1913 E Vernon Ave, Vernon, CA 90058, United States",
+    "rating": 5,
+    "reviews": 5,
+    "location": {
+      "lat": 34.0045347,
+      "lng": -118.238234
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJo7rlvt7JwoARtH_UQ6RX8dU"
+  },
+  {
+    "source": "google_places",
+    "name": "Gonzalez Roofing INC",
+    "address": "600 S Locust Cir, Compton, CA 90221, United States",
+    "rating": 4.8,
+    "reviews": 30,
+    "location": {
+      "lat": 33.8916331,
+      "lng": -118.2002791
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJIZLHgaHMwoAR6UDrLUA61Zg"
+  },
+  {
+    "source": "google_places",
+    "name": "H&N Roofs",
+    "address": "2701 E Gage Ave #418, Huntington Park, CA 90255, United States",
+    "rating": 4.8,
+    "reviews": 67,
+    "location": {
+      "lat": 33.9819484,
+      "lng": -118.2222842
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAVGvt1fJwoAR1W_IxRE40is"
+  },
+  {
+    "source": "google_places",
+    "name": "Skyline Roof Solutions Hub",
+    "address": "1400 1/2 E 62nd St, Los Angeles, CA 90001, United States",
+    "rating": 5,
+    "reviews": 7,
+    "location": {
+      "lat": 33.9830385,
+      "lng": -118.2496722
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJTXJhY8LJwoARc7VmYklNmmc"
+  },
+  {
+    "source": "google_places",
+    "name": "All In Roofing",
+    "address": "800 S Eastman Ave, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 207,
+    "location": {
+      "lat": 34.0253631,
+      "lng": -118.1859003
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJq3f6zzwuMYQRWIH6DRkt5ls"
+  },
+  {
+    "source": "google_places",
+    "name": "Quality Roofing Specialists",
+    "address": "2850 E 46th St Unit B, Vernon, CA 90058, United States",
+    "rating": 5,
+    "reviews": 90,
+    "location": {
+      "lat": 34.0014788,
+      "lng": -118.2176658
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJY-O0LoNSpCER8tDoaQ8hV20"
+  },
+  {
+    "source": "google_places",
+    "name": "Zornex Key Roofers",
+    "address": "7887 Garfield Ave, Bell Gardens, CA 90201, United States",
+    "rating": 4.9,
+    "reviews": 29,
+    "location": {
+      "lat": 33.9602984,
+      "lng": -118.1564296
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJb8vc6U3NwoARD017U8z6QQs"
+  },
+  {
+    "source": "google_places",
+    "name": "Confirmed Roofing Experts - Roofing Contractor",
+    "address": "10801 National Blvd Suite 573, Los Angeles, CA 90064, United States",
+    "rating": 5,
+    "reviews": 122,
+    "location": {
+      "lat": 34.0312037,
+      "lng": -118.4204325
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJV6zkb75Z1qMRSRe3rRevA4E"
+  },
+  {
+    "source": "google_places",
+    "name": "Roofers Expert",
+    "address": "6240 Sunset Blvd, Los Angeles, CA 90028, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 34.0978675,
+      "lng": -118.3251254
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJI2BHwDe_woAR20b8hqU_xZo"
+  },
+  {
+    "source": "google_places",
+    "name": "Shingle Guard Roofs.",
+    "address": "612 W 6th St, Los Angeles, CA 90017, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 34.0482526,
+      "lng": -118.2559341
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVVVFY7THwoARHtwPb-3a3WA"
+  },
+  {
+    "source": "google_places",
+    "name": "Expo Roofing Inc",
+    "address": "700 W 5th St, Los Angeles, CA 90071, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 34.0510866,
+      "lng": -118.2557074
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ3Z0bTrPHwoAR7djeOiyZMr4"
+  },
+  {
+    "source": "google_places",
+    "name": "Affordable Roofing Expert Los Angeles",
+    "address": "4211 Arlington Ave, Los Angeles, CA 90008, United States",
+    "rating": null,
+    "reviews": null,
+    "location": {
+      "lat": 34.0069329,
+      "lng": -118.3186053
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJbWxCiXS3woAR7zENdG4pq6o"
+  },
+  {
+    "source": "google_places",
+    "name": "The Roofing Experts Lennox",
+    "address": "10827 Hawthorne Blvd #100, Lennox, CA 90304, United States",
+    "rating": 4.8,
+    "reviews": 61,
+    "location": {
+      "lat": 33.9371871,
+      "lng": -118.3531606
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJJZ1nUjW3woAREm6rQibSDbs"
+  },
+  {
+    "source": "google_places",
+    "name": "ez roofing",
+    "address": "2324 S Atlantic Blvd Unit B, Monterey Park, CA 91754, United States",
+    "rating": 5,
+    "reviews": 17,
+    "location": {
+      "lat": 34.036724,
+      "lng": -118.1471872
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJjbT3rYPJwoARwDGyP059s8s"
+  },
+  {
+    "source": "google_places",
+    "name": "Nexo Xpert Roofing",
+    "address": "1247 W 130th St, Gardena, CA 90247, United States",
+    "rating": 4.6,
+    "reviews": 14,
+    "location": {
+      "lat": 33.9146917,
+      "lng": -118.2982001
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJa5bbKOfLwoARmX8BBnPSVkQ"
+  },
+  {
+    "source": "google_places",
+    "name": "Expert Roofing and Gutters.",
+    "address": "1152 W 31st St, Los Angeles, CA 90007, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 34.02633,
+      "lng": -118.28775
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJfbYW61m3woAR0xc156hBQ5E"
+  },
+  {
+    "source": "google_places",
+    "name": "Francisco's Roofing Inc.",
+    "address": "124 E Avenue 40, Los Angeles, CA 90031, United States",
+    "rating": 4.9,
+    "reviews": 83,
+    "location": {
+      "lat": 34.091386,
+      "lng": -118.2097986
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "store",
+      "establishment"
+    ],
+    "place_id": "ChIJxWy1QZJLgaQRDYh9U9CSdb0"
+  },
+  {
+    "source": "google_places",
+    "name": "XenoFix Pro Roofers",
+    "address": "4850 Rivergrade Rd, Irwindale, CA 91706, United States",
+    "rating": 4.9,
+    "reviews": 28,
+    "location": {
+      "lat": 34.095249,
+      "lng": -117.9880948
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJpaoFX-rZwoAReodITL1gjcU"
+  },
+  {
+    "source": "google_places",
+    "name": "LA Roofing Contractors Pros",
+    "address": "1032 Crenshaw Blvd Suite C, Los Angeles, CA 90019, United States",
+    "rating": 4.6,
+    "reviews": 34,
+    "location": {
+      "lat": 34.0533932,
+      "lng": -118.3230625
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ25oXDdC5woARnlPJyfxf44k"
+  },
+  {
+    "source": "google_places",
+    "name": "Kayhan's Roofing",
+    "address": "1010 Wilshire Blvd, Los Angeles, CA 90017, United States",
+    "rating": 5,
+    "reviews": 34,
+    "location": {
+      "lat": 34.0515795,
+      "lng": -118.2623011
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJlWQxyXMhpAgRjkL51uYN3Uw"
+  },
+  {
+    "source": "google_places",
+    "name": "Superman Roofing LA 엘에이 루핑.",
+    "address": "4100 W Pico Blvd #3, Los Angeles, CA 90019, United States",
+    "rating": 5,
+    "reviews": 14,
+    "location": {
+      "lat": 34.0472586,
+      "lng": -118.3250312
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "lodging",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJdVk34i_grCERKoHrPvcus1s"
+  },
+  {
+    "source": "google_places",
+    "name": "Huntington Roofing Experts",
+    "address": "7511 State St, Huntington Park, CA 90255, United States",
+    "rating": 4.8,
+    "reviews": 28,
+    "location": {
+      "lat": 33.9697952,
+      "lng": -118.2101229
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJDf1-nULJwoARbKed2S90oyA"
+  }
+]

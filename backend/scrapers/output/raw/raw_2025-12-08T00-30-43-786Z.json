@@ -1,0 +1,3276 @@
+[
+  {
+    "source": "google_places",
+    "name": "D & J Roofing, Inc.",
+    "address": "1220 S Lyon St, Santa Ana, CA 92705, United States",
+    "rating": 3.7,
+    "reviews": 7,
+    "location": {
+      "lat": 33.7326987,
+      "lng": -117.8454187
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJt_ms8ELZ3IARa8YxXlu5j7A"
+  },
+  {
+    "source": "google_places",
+    "name": "A & D Roofing Inc",
+    "address": "11622 Salinaz Dr Unit G, Garden Grove, CA 92843, United States",
+    "rating": 5,
+    "reviews": 6,
+    "location": {
+      "lat": 33.7638129,
+      "lng": -117.9269136
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJcajxjhIt3YARkRnR0FWXPEM"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing",
+    "address": "Irvine, CA 92602, United States",
+    "rating": 4.8,
+    "reviews": 112,
+    "location": {
+      "lat": 33.7514861,
+      "lng": -117.7549295
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJp6zleYbg3IAR1TTSKRlTp84"
+  },
+  {
+    "source": "google_places",
+    "name": "Specialist Roofing & Repair",
+    "address": "586 N Batavia St, Orange, CA 92868, United States",
+    "rating": 4.9,
+    "reviews": 245,
+    "location": {
+      "lat": 33.796648,
+      "lng": -117.862961
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJxZqTrIrBwoARPyOIKvrLj70"
+  },
+  {
+    "source": "google_places",
+    "name": "One Stop Roofing",
+    "address": "2302 S Fairview St, Santa Ana, CA 92704, United States",
+    "rating": 5,
+    "reviews": 149,
+    "location": {
+      "lat": 33.7163378,
+      "lng": -117.9082969
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZcb-U1fv3IARlGzCfE1BTPM"
+  },
+  {
+    "source": "google_places",
+    "name": "Stay Dry Roofing Co.",
+    "address": "1820 S Grand Ave, Santa Ana, CA 95014, United States",
+    "rating": 4.8,
+    "reviews": 22,
+    "location": {
+      "lat": 33.7232133,
+      "lng": -117.8507191
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJtTPlJkbZ3IARmW48C43cBq4"
+  },
+  {
+    "source": "google_places",
+    "name": "Fox Roofing Company",
+    "address": "3333 Michelson Dr #300, Irvine, CA 92612, United States",
+    "rating": 5,
+    "reviews": 66,
+    "location": {
+      "lat": 33.67246660000001,
+      "lng": -117.8437194
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJNwj_t_g_JU4R3numuCQ82Kg"
+  },
+  {
+    "source": "google_places",
+    "name": "Luis Mendoza Roofing",
+    "address": "2323 W 12th St, Santa Ana, CA 92703, United States",
+    "rating": 4.9,
+    "reviews": 41,
+    "location": {
+      "lat": 33.754966,
+      "lng": -117.901501
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJjWPm12nY3IARAFQZl_2RMi8"
+  },
+  {
+    "source": "google_places",
+    "name": "Tustin Roofing Company",
+    "address": "13771 Newport Ave #278, Tustin, CA 92780, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 33.7408421,
+      "lng": -117.8208017
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVzfvJ3fb3IARU-kgRmaOCys"
+  },
+  {
+    "source": "google_places",
+    "name": "Power Roofing Orange County",
+    "address": "3301 Michelson Dr Suite 2417, Irvine, CA 92612, United States",
+    "rating": 4.8,
+    "reviews": 19,
+    "location": {
+      "lat": 33.6712303,
+      "lng": -117.8440556
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJMVci1pKZi6ARri-cQFa1Hp8"
+  },
+  {
+    "source": "google_places",
+    "name": "Meyers Roofing Co",
+    "address": "17322 Murphy Ave, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 83,
+    "location": {
+      "lat": 33.6832647,
+      "lng": -117.8332138
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJucIasC1AsUARvpUvrS9qsx0"
+  },
+  {
+    "source": "google_places",
+    "name": "Roof Pro",
+    "address": "2120 E Lambert Rd STE D, La Habra, CA 90631, United States",
+    "rating": 4.8,
+    "reviews": 148,
+    "location": {
+      "lat": 33.9241535,
+      "lng": -117.9227491
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJv8aMbBQr3YAR1nLUOl4HCqI"
+  },
+  {
+    "source": "google_places",
+    "name": "Guardian Roofs",
+    "address": "1010 N Batavia St Suite F, Orange, CA 92867, United States",
+    "rating": 4.7,
+    "reviews": 287,
+    "location": {
+      "lat": 33.8046579,
+      "lng": -117.8622328
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJJ7poBG_X3IARxNWcbswJmSw"
+  },
+  {
+    "source": "google_places",
+    "name": "DK Commercial Roofing of Irvine",
+    "address": "2372 Morse Ave #923, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 12,
+    "location": {
+      "lat": 33.6815906,
+      "lng": -117.8492137
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJY62yYUjf3IARHUtptmwW7NI"
+  },
+  {
+    "source": "google_places",
+    "name": "Bartlett Roofing",
+    "address": "18019 Sky Park Cir Suite G, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 10,
+    "location": {
+      "lat": 33.6881944,
+      "lng": -117.8551262
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJhzz5ya_f3IARhAdMQn3HmUk"
+  },
+  {
+    "source": "google_places",
+    "name": "Horizon Roofing",
+    "address": "2030 Main St # 1300, Irvine, CA 92614, United States",
+    "rating": 4.8,
+    "reviews": 59,
+    "location": {
+      "lat": 33.6831353,
+      "lng": -117.8531664
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "general_contractor",
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYx300_rW3IARI1BtNBxtNUs"
+  },
+  {
+    "source": "google_places",
+    "name": "Pacific Roofing Systems",
+    "address": "8 McLaren # D, Irvine, CA 92618, United States",
+    "rating": 4.7,
+    "reviews": 45,
+    "location": {
+      "lat": 33.634144,
+      "lng": -117.718293
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAQAAAETw3IARI8A9rbO68gA"
+  },
+  {
+    "source": "google_places",
+    "name": "Santa Ana Roofing",
+    "address": "301 W 4th St #3, Santa Ana, CA 92701, United States",
+    "rating": 5,
+    "reviews": 16,
+    "location": {
+      "lat": 33.7482421,
+      "lng": -117.8699509
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJMXoEcgfZ3IARqQJEvkVy9Ew"
+  },
+  {
+    "source": "google_places",
+    "name": "U.S. Best Roofing, Inc.",
+    "address": "2913 El Camino Real #608, Tustin, CA 92782, United States",
+    "rating": 5,
+    "reviews": 15,
+    "location": {
+      "lat": 33.7248362,
+      "lng": -117.7932679
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJpxjoZqbd3IARDI-rXzuwSV4"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing, Inc.",
+    "address": "18271 Gramercy Dr, Santa Ana, CA 92705, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 33.7653721,
+      "lng": -117.8138451
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJr6wl13SSCSURePL0EajDy0E"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing",
+    "address": "Irvine, CA 92602, United States",
+    "rating": 4.8,
+    "reviews": 112,
+    "location": {
+      "lat": 33.7514861,
+      "lng": -117.7549295
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJp6zleYbg3IAR1TTSKRlTp84"
+  },
+  {
+    "source": "google_places",
+    "name": "Santa Ana Roofing",
+    "address": "301 W 4th St #3, Santa Ana, CA 92701, United States",
+    "rating": 5,
+    "reviews": 16,
+    "location": {
+      "lat": 33.7482421,
+      "lng": -117.8699509
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJMXoEcgfZ3IARqQJEvkVy9Ew"
+  },
+  {
+    "source": "google_places",
+    "name": "Specialist Roofing & Repair",
+    "address": "586 N Batavia St, Orange, CA 92868, United States",
+    "rating": 4.9,
+    "reviews": 245,
+    "location": {
+      "lat": 33.796648,
+      "lng": -117.862961
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJxZqTrIrBwoARPyOIKvrLj70"
+  },
+  {
+    "source": "google_places",
+    "name": "One Stop Roofing",
+    "address": "2302 S Fairview St, Santa Ana, CA 92704, United States",
+    "rating": 5,
+    "reviews": 149,
+    "location": {
+      "lat": 33.7163378,
+      "lng": -117.9082969
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZcb-U1fv3IARlGzCfE1BTPM"
+  },
+  {
+    "source": "google_places",
+    "name": "Top Roofing Services",
+    "address": "2051 E Cerritos Ave STE 8C, Anaheim, CA 92806, United States",
+    "rating": 5,
+    "reviews": 45,
+    "location": {
+      "lat": 33.811339,
+      "lng": -117.8874754
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYWkLJ5fb3IAR60JvaT6Ja1Y"
+  },
+  {
+    "source": "google_places",
+    "name": "Horizon Roofing",
+    "address": "2030 Main St # 1300, Irvine, CA 92614, United States",
+    "rating": 4.8,
+    "reviews": 59,
+    "location": {
+      "lat": 33.6831353,
+      "lng": -117.8531664
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "general_contractor",
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYx300_rW3IARI1BtNBxtNUs"
+  },
+  {
+    "source": "google_places",
+    "name": "Meyers Roofing Co",
+    "address": "17322 Murphy Ave, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 83,
+    "location": {
+      "lat": 33.6832647,
+      "lng": -117.8332138
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJucIasC1AsUARvpUvrS9qsx0"
+  },
+  {
+    "source": "google_places",
+    "name": "Fox Roofing Company",
+    "address": "3333 Michelson Dr #300, Irvine, CA 92612, United States",
+    "rating": 5,
+    "reviews": 66,
+    "location": {
+      "lat": 33.67246660000001,
+      "lng": -117.8437194
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJNwj_t_g_JU4R3numuCQ82Kg"
+  },
+  {
+    "source": "google_places",
+    "name": "Tustin Roofing Company",
+    "address": "13771 Newport Ave #278, Tustin, CA 92780, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 33.7408421,
+      "lng": -117.8208017
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVzfvJ3fb3IARU-kgRmaOCys"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing, Inc.",
+    "address": "18271 Gramercy Dr, Santa Ana, CA 92705, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 33.7653721,
+      "lng": -117.8138451
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJr6wl13SSCSURePL0EajDy0E"
+  },
+  {
+    "source": "google_places",
+    "name": "Garden Grove Roof Pros",
+    "address": "12570 Industry St, Garden Grove, CA 92845, United States",
+    "rating": 5,
+    "reviews": 42,
+    "location": {
+      "lat": 33.7796284,
+      "lng": -118.0074346
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJUb4I9zsv3YARZ6CZzgd6m3I"
+  },
+  {
+    "source": "google_places",
+    "name": "Antis Roofing & Waterproofing",
+    "address": "2649 Campus Dr, Irvine, CA 92612, United States",
+    "rating": 4.8,
+    "reviews": 355,
+    "location": {
+      "lat": 33.6672543,
+      "lng": -117.8553135
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJiWooFmPo3IARfeQ22Ilir5w"
+  },
+  {
+    "source": "google_places",
+    "name": "U.S. Best Roofing, Inc.",
+    "address": "2913 El Camino Real #608, Tustin, CA 92782, United States",
+    "rating": 5,
+    "reviews": 15,
+    "location": {
+      "lat": 33.7248362,
+      "lng": -117.7932679
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJpxjoZqbd3IARDI-rXzuwSV4"
+  },
+  {
+    "source": "google_places",
+    "name": "Guardian Roofs",
+    "address": "1010 N Batavia St Suite F, Orange, CA 92867, United States",
+    "rating": 4.7,
+    "reviews": 287,
+    "location": {
+      "lat": 33.8046579,
+      "lng": -117.8622328
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJJ7poBG_X3IARxNWcbswJmSw"
+  },
+  {
+    "source": "google_places",
+    "name": "All Service Roofing",
+    "address": "16371 Hemlock St, Fountain Valley, CA 92708, United States",
+    "rating": 4.9,
+    "reviews": 106,
+    "location": {
+      "lat": 33.7252132,
+      "lng": -117.9619315
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ97l9FGEn3YARTd1GkMq9R5I"
+  },
+  {
+    "source": "google_places",
+    "name": "Superior Roofing Systems",
+    "address": "1101 E Gene Autry Way, Anaheim, CA 92805, United States",
+    "rating": 4.9,
+    "reviews": 80,
+    "location": {
+      "lat": 33.8001756,
+      "lng": -117.895759
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJOxatdtHb3IARyh7gNrdgYUg"
+  },
+  {
+    "source": "google_places",
+    "name": "Master Roofing Inc.",
+    "address": "2131 Placentia Ave Unit A, Costa Mesa, CA 92627, United States",
+    "rating": 4.8,
+    "reviews": 120,
+    "location": {
+      "lat": 33.6516161,
+      "lng": -117.932441
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZQD8K6nf3IARl-TLtIPvYQA"
+  },
+  {
+    "source": "google_places",
+    "name": "Stay Dry Roofing Co.",
+    "address": "1820 S Grand Ave, Santa Ana, CA 95014, United States",
+    "rating": 4.8,
+    "reviews": 22,
+    "location": {
+      "lat": 33.7232133,
+      "lng": -117.8507191
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJtTPlJkbZ3IARmW48C43cBq4"
+  },
+  {
+    "source": "google_places",
+    "name": "Optimal Roofing & Solar",
+    "address": "15941 Red Hill Ave, North Tustin, CA 92705, United States",
+    "rating": 4.9,
+    "reviews": 16,
+    "location": {
+      "lat": 33.7124616,
+      "lng": -117.8373543
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ_e6Aiirf3IARovo8BDfirlo"
+  },
+  {
+    "source": "google_places",
+    "name": "Bartlett Roofing",
+    "address": "18019 Sky Park Cir Suite G, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 10,
+    "location": {
+      "lat": 33.6881944,
+      "lng": -117.8551262
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJhzz5ya_f3IARhAdMQn3HmUk"
+  },
+  {
+    "source": "google_places",
+    "name": "Premium Roofing Systems",
+    "address": "1110 E 4th St, Santa Ana, CA 92701, United States",
+    "rating": 4.8,
+    "reviews": 98,
+    "location": {
+      "lat": 33.7476765,
+      "lng": -117.8537716
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJR7KQFfQh3YARWtwkZjNmsIk"
+  },
+  {
+    "source": "google_places",
+    "name": "Specialist Roofing & Repair",
+    "address": "586 N Batavia St, Orange, CA 92868, United States",
+    "rating": 4.9,
+    "reviews": 245,
+    "location": {
+      "lat": 33.796648,
+      "lng": -117.862961
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJxZqTrIrBwoARPyOIKvrLj70"
+  },
+  {
+    "source": "google_places",
+    "name": "One Stop Roofing",
+    "address": "2302 S Fairview St, Santa Ana, CA 92704, United States",
+    "rating": 5,
+    "reviews": 149,
+    "location": {
+      "lat": 33.7163378,
+      "lng": -117.9082969
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZcb-U1fv3IARlGzCfE1BTPM"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing",
+    "address": "Irvine, CA 92602, United States",
+    "rating": 4.8,
+    "reviews": 112,
+    "location": {
+      "lat": 33.7514861,
+      "lng": -117.7549295
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJp6zleYbg3IAR1TTSKRlTp84"
+  },
+  {
+    "source": "google_places",
+    "name": "Top Roofing Services",
+    "address": "2051 E Cerritos Ave STE 8C, Anaheim, CA 92806, United States",
+    "rating": 5,
+    "reviews": 45,
+    "location": {
+      "lat": 33.811339,
+      "lng": -117.8874754
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYWkLJ5fb3IAR60JvaT6Ja1Y"
+  },
+  {
+    "source": "google_places",
+    "name": "Meyers Roofing Co",
+    "address": "17322 Murphy Ave, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 83,
+    "location": {
+      "lat": 33.6832647,
+      "lng": -117.8332138
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJucIasC1AsUARvpUvrS9qsx0"
+  },
+  {
+    "source": "google_places",
+    "name": "Stay Dry Roofing Co.",
+    "address": "1820 S Grand Ave, Santa Ana, CA 95014, United States",
+    "rating": 4.8,
+    "reviews": 22,
+    "location": {
+      "lat": 33.7232133,
+      "lng": -117.8507191
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJtTPlJkbZ3IARmW48C43cBq4"
+  },
+  {
+    "source": "google_places",
+    "name": "Santa Ana Roofing",
+    "address": "301 W 4th St #3, Santa Ana, CA 92701, United States",
+    "rating": 5,
+    "reviews": 16,
+    "location": {
+      "lat": 33.7482421,
+      "lng": -117.8699509
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJMXoEcgfZ3IARqQJEvkVy9Ew"
+  },
+  {
+    "source": "google_places",
+    "name": "Precision Roofing & Waterproofing",
+    "address": "8 McLaren # L, Irvine, CA 92618, United States",
+    "rating": 5,
+    "reviews": 51,
+    "location": {
+      "lat": 33.6341058,
+      "lng": -117.7176651
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJOSZLFfXp3IART1X_mCTzy6Q"
+  },
+  {
+    "source": "google_places",
+    "name": "Horizon Roofing",
+    "address": "2030 Main St # 1300, Irvine, CA 92614, United States",
+    "rating": 4.8,
+    "reviews": 59,
+    "location": {
+      "lat": 33.6831353,
+      "lng": -117.8531664
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "general_contractor",
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYx300_rW3IARI1BtNBxtNUs"
+  },
+  {
+    "source": "google_places",
+    "name": "Tustin Roofing Company",
+    "address": "13771 Newport Ave #278, Tustin, CA 92780, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 33.7408421,
+      "lng": -117.8208017
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVzfvJ3fb3IARU-kgRmaOCys"
+  },
+  {
+    "source": "google_places",
+    "name": "All In Roofing",
+    "address": "800 S Eastman Ave, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 207,
+    "location": {
+      "lat": 34.0253631,
+      "lng": -118.1859003
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJq3f6zzwuMYQRWIH6DRkt5ls"
+  },
+  {
+    "source": "google_places",
+    "name": "Antis Roofing & Waterproofing",
+    "address": "2649 Campus Dr, Irvine, CA 92612, United States",
+    "rating": 4.8,
+    "reviews": 355,
+    "location": {
+      "lat": 33.6672543,
+      "lng": -117.8553135
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJiWooFmPo3IARfeQ22Ilir5w"
+  },
+  {
+    "source": "google_places",
+    "name": "Fox Roofing Company",
+    "address": "3333 Michelson Dr #300, Irvine, CA 92612, United States",
+    "rating": 5,
+    "reviews": 66,
+    "location": {
+      "lat": 33.67246660000001,
+      "lng": -117.8437194
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJNwj_t_g_JU4R3numuCQ82Kg"
+  },
+  {
+    "source": "google_places",
+    "name": "The Affordable Roofers",
+    "address": "565 W Lambert Rd, Brea, CA 92821, United States",
+    "rating": 5,
+    "reviews": 20,
+    "location": {
+      "lat": 33.9251599,
+      "lng": -117.90468
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJQRYOTJHV3IARQXl1RoX5fl8"
+  },
+  {
+    "source": "google_places",
+    "name": "Superior Roofing Systems",
+    "address": "1101 E Gene Autry Way, Anaheim, CA 92805, United States",
+    "rating": 4.9,
+    "reviews": 80,
+    "location": {
+      "lat": 33.8001756,
+      "lng": -117.895759
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJOxatdtHb3IARyh7gNrdgYUg"
+  },
+  {
+    "source": "google_places",
+    "name": "All Service Roofing",
+    "address": "16371 Hemlock St, Fountain Valley, CA 92708, United States",
+    "rating": 4.9,
+    "reviews": 106,
+    "location": {
+      "lat": 33.7252132,
+      "lng": -117.9619315
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ97l9FGEn3YARTd1GkMq9R5I"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing, Inc.",
+    "address": "18271 Gramercy Dr, Santa Ana, CA 92705, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 33.7653721,
+      "lng": -117.8138451
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJr6wl13SSCSURePL0EajDy0E"
+  },
+  {
+    "source": "google_places",
+    "name": "South County Roofing",
+    "address": "23511 White Dove Dr, Lake Forest, CA 92630, United States",
+    "rating": 4.7,
+    "reviews": 27,
+    "location": {
+      "lat": 33.6211523,
+      "lng": -117.7119769
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJfQWFE_Xo3IARheZI06_S75A"
+  },
+  {
+    "source": "google_places",
+    "name": "U.S. Best Roofing, Inc.",
+    "address": "2913 El Camino Real #608, Tustin, CA 92782, United States",
+    "rating": 5,
+    "reviews": 15,
+    "location": {
+      "lat": 33.7248362,
+      "lng": -117.7932679
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJpxjoZqbd3IARDI-rXzuwSV4"
+  },
+  {
+    "source": "google_places",
+    "name": "Premium Roofing Systems",
+    "address": "1110 E 4th St, Santa Ana, CA 92701, United States",
+    "rating": 4.8,
+    "reviews": 98,
+    "location": {
+      "lat": 33.7476765,
+      "lng": -117.8537716
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJR7KQFfQh3YARWtwkZjNmsIk"
+  },
+  {
+    "source": "google_places",
+    "name": "Specialist Roofing & Repair",
+    "address": "586 N Batavia St, Orange, CA 92868, United States",
+    "rating": 4.9,
+    "reviews": 245,
+    "location": {
+      "lat": 33.796648,
+      "lng": -117.862961
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJxZqTrIrBwoARPyOIKvrLj70"
+  },
+  {
+    "source": "google_places",
+    "name": "One Stop Roofing",
+    "address": "2302 S Fairview St, Santa Ana, CA 92704, United States",
+    "rating": 5,
+    "reviews": 149,
+    "location": {
+      "lat": 33.7163378,
+      "lng": -117.9082969
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZcb-U1fv3IARlGzCfE1BTPM"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing",
+    "address": "Irvine, CA 92602, United States",
+    "rating": 4.8,
+    "reviews": 112,
+    "location": {
+      "lat": 33.7514861,
+      "lng": -117.7549295
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJp6zleYbg3IAR1TTSKRlTp84"
+  },
+  {
+    "source": "google_places",
+    "name": "Top Roofing Services",
+    "address": "2051 E Cerritos Ave STE 8C, Anaheim, CA 92806, United States",
+    "rating": 5,
+    "reviews": 45,
+    "location": {
+      "lat": 33.811339,
+      "lng": -117.8874754
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYWkLJ5fb3IAR60JvaT6Ja1Y"
+  },
+  {
+    "source": "google_places",
+    "name": "Meyers Roofing Co",
+    "address": "17322 Murphy Ave, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 83,
+    "location": {
+      "lat": 33.6832647,
+      "lng": -117.8332138
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJucIasC1AsUARvpUvrS9qsx0"
+  },
+  {
+    "source": "google_places",
+    "name": "Stay Dry Roofing Co.",
+    "address": "1820 S Grand Ave, Santa Ana, CA 95014, United States",
+    "rating": 4.8,
+    "reviews": 22,
+    "location": {
+      "lat": 33.7232133,
+      "lng": -117.8507191
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJtTPlJkbZ3IARmW48C43cBq4"
+  },
+  {
+    "source": "google_places",
+    "name": "Santa Ana Roofing",
+    "address": "301 W 4th St #3, Santa Ana, CA 92701, United States",
+    "rating": 5,
+    "reviews": 16,
+    "location": {
+      "lat": 33.7482421,
+      "lng": -117.8699509
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJMXoEcgfZ3IARqQJEvkVy9Ew"
+  },
+  {
+    "source": "google_places",
+    "name": "Precision Roofing & Waterproofing",
+    "address": "8 McLaren # L, Irvine, CA 92618, United States",
+    "rating": 5,
+    "reviews": 51,
+    "location": {
+      "lat": 33.6341058,
+      "lng": -117.7176651
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJOSZLFfXp3IART1X_mCTzy6Q"
+  },
+  {
+    "source": "google_places",
+    "name": "Horizon Roofing",
+    "address": "2030 Main St # 1300, Irvine, CA 92614, United States",
+    "rating": 4.8,
+    "reviews": 59,
+    "location": {
+      "lat": 33.6831353,
+      "lng": -117.8531664
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "general_contractor",
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYx300_rW3IARI1BtNBxtNUs"
+  },
+  {
+    "source": "google_places",
+    "name": "Tustin Roofing Company",
+    "address": "13771 Newport Ave #278, Tustin, CA 92780, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 33.7408421,
+      "lng": -117.8208017
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVzfvJ3fb3IARU-kgRmaOCys"
+  },
+  {
+    "source": "google_places",
+    "name": "All In Roofing",
+    "address": "800 S Eastman Ave, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 207,
+    "location": {
+      "lat": 34.0253631,
+      "lng": -118.1859003
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJq3f6zzwuMYQRWIH6DRkt5ls"
+  },
+  {
+    "source": "google_places",
+    "name": "Antis Roofing & Waterproofing",
+    "address": "2649 Campus Dr, Irvine, CA 92612, United States",
+    "rating": 4.8,
+    "reviews": 355,
+    "location": {
+      "lat": 33.6672543,
+      "lng": -117.8553135
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJiWooFmPo3IARfeQ22Ilir5w"
+  },
+  {
+    "source": "google_places",
+    "name": "Fox Roofing Company",
+    "address": "3333 Michelson Dr #300, Irvine, CA 92612, United States",
+    "rating": 5,
+    "reviews": 66,
+    "location": {
+      "lat": 33.67246660000001,
+      "lng": -117.8437194
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJNwj_t_g_JU4R3numuCQ82Kg"
+  },
+  {
+    "source": "google_places",
+    "name": "The Affordable Roofers",
+    "address": "565 W Lambert Rd, Brea, CA 92821, United States",
+    "rating": 5,
+    "reviews": 20,
+    "location": {
+      "lat": 33.9251599,
+      "lng": -117.90468
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJQRYOTJHV3IARQXl1RoX5fl8"
+  },
+  {
+    "source": "google_places",
+    "name": "Superior Roofing Systems",
+    "address": "1101 E Gene Autry Way, Anaheim, CA 92805, United States",
+    "rating": 4.9,
+    "reviews": 80,
+    "location": {
+      "lat": 33.8001756,
+      "lng": -117.895759
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJOxatdtHb3IARyh7gNrdgYUg"
+  },
+  {
+    "source": "google_places",
+    "name": "All Service Roofing",
+    "address": "16371 Hemlock St, Fountain Valley, CA 92708, United States",
+    "rating": 4.9,
+    "reviews": 106,
+    "location": {
+      "lat": 33.7252132,
+      "lng": -117.9619315
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ97l9FGEn3YARTd1GkMq9R5I"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing, Inc.",
+    "address": "18271 Gramercy Dr, Santa Ana, CA 92705, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 33.7653721,
+      "lng": -117.8138451
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJr6wl13SSCSURePL0EajDy0E"
+  },
+  {
+    "source": "google_places",
+    "name": "South County Roofing",
+    "address": "23511 White Dove Dr, Lake Forest, CA 92630, United States",
+    "rating": 4.7,
+    "reviews": 27,
+    "location": {
+      "lat": 33.6211523,
+      "lng": -117.7119769
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJfQWFE_Xo3IARheZI06_S75A"
+  },
+  {
+    "source": "google_places",
+    "name": "U.S. Best Roofing, Inc.",
+    "address": "2913 El Camino Real #608, Tustin, CA 92782, United States",
+    "rating": 5,
+    "reviews": 15,
+    "location": {
+      "lat": 33.7248362,
+      "lng": -117.7932679
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJpxjoZqbd3IARDI-rXzuwSV4"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing",
+    "address": "Irvine, CA 92602, United States",
+    "rating": 4.8,
+    "reviews": 112,
+    "location": {
+      "lat": 33.7514861,
+      "lng": -117.7549295
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJp6zleYbg3IAR1TTSKRlTp84"
+  },
+  {
+    "source": "google_places",
+    "name": "Santa Ana Roofing",
+    "address": "301 W 4th St #3, Santa Ana, CA 92701, United States",
+    "rating": 5,
+    "reviews": 16,
+    "location": {
+      "lat": 33.7482421,
+      "lng": -117.8699509
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJMXoEcgfZ3IARqQJEvkVy9Ew"
+  },
+  {
+    "source": "google_places",
+    "name": "Specialist Roofing & Repair",
+    "address": "586 N Batavia St, Orange, CA 92868, United States",
+    "rating": 4.9,
+    "reviews": 245,
+    "location": {
+      "lat": 33.796648,
+      "lng": -117.862961
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJxZqTrIrBwoARPyOIKvrLj70"
+  },
+  {
+    "source": "google_places",
+    "name": "One Stop Roofing",
+    "address": "2302 S Fairview St, Santa Ana, CA 92704, United States",
+    "rating": 5,
+    "reviews": 149,
+    "location": {
+      "lat": 33.7163378,
+      "lng": -117.9082969
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZcb-U1fv3IARlGzCfE1BTPM"
+  },
+  {
+    "source": "google_places",
+    "name": "Top Roofing Services",
+    "address": "2051 E Cerritos Ave STE 8C, Anaheim, CA 92806, United States",
+    "rating": 5,
+    "reviews": 45,
+    "location": {
+      "lat": 33.811339,
+      "lng": -117.8874754
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYWkLJ5fb3IAR60JvaT6Ja1Y"
+  },
+  {
+    "source": "google_places",
+    "name": "Horizon Roofing",
+    "address": "2030 Main St # 1300, Irvine, CA 92614, United States",
+    "rating": 4.8,
+    "reviews": 59,
+    "location": {
+      "lat": 33.6831353,
+      "lng": -117.8531664
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "general_contractor",
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYx300_rW3IARI1BtNBxtNUs"
+  },
+  {
+    "source": "google_places",
+    "name": "Meyers Roofing Co",
+    "address": "17322 Murphy Ave, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 83,
+    "location": {
+      "lat": 33.6832647,
+      "lng": -117.8332138
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJucIasC1AsUARvpUvrS9qsx0"
+  },
+  {
+    "source": "google_places",
+    "name": "Fox Roofing Company",
+    "address": "3333 Michelson Dr #300, Irvine, CA 92612, United States",
+    "rating": 5,
+    "reviews": 66,
+    "location": {
+      "lat": 33.67246660000001,
+      "lng": -117.8437194
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJNwj_t_g_JU4R3numuCQ82Kg"
+  },
+  {
+    "source": "google_places",
+    "name": "Tustin Roofing Company",
+    "address": "13771 Newport Ave #278, Tustin, CA 92780, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 33.7408421,
+      "lng": -117.8208017
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVzfvJ3fb3IARU-kgRmaOCys"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing, Inc.",
+    "address": "18271 Gramercy Dr, Santa Ana, CA 92705, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 33.7653721,
+      "lng": -117.8138451
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJr6wl13SSCSURePL0EajDy0E"
+  },
+  {
+    "source": "google_places",
+    "name": "Garden Grove Roof Pros",
+    "address": "12570 Industry St, Garden Grove, CA 92845, United States",
+    "rating": 5,
+    "reviews": 42,
+    "location": {
+      "lat": 33.7796284,
+      "lng": -118.0074346
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJUb4I9zsv3YARZ6CZzgd6m3I"
+  },
+  {
+    "source": "google_places",
+    "name": "Antis Roofing & Waterproofing",
+    "address": "2649 Campus Dr, Irvine, CA 92612, United States",
+    "rating": 4.8,
+    "reviews": 355,
+    "location": {
+      "lat": 33.6672543,
+      "lng": -117.8553135
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJiWooFmPo3IARfeQ22Ilir5w"
+  },
+  {
+    "source": "google_places",
+    "name": "U.S. Best Roofing, Inc.",
+    "address": "2913 El Camino Real #608, Tustin, CA 92782, United States",
+    "rating": 5,
+    "reviews": 15,
+    "location": {
+      "lat": 33.7248362,
+      "lng": -117.7932679
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJpxjoZqbd3IARDI-rXzuwSV4"
+  },
+  {
+    "source": "google_places",
+    "name": "Guardian Roofs",
+    "address": "1010 N Batavia St Suite F, Orange, CA 92867, United States",
+    "rating": 4.7,
+    "reviews": 287,
+    "location": {
+      "lat": 33.8046579,
+      "lng": -117.8622328
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJJ7poBG_X3IARxNWcbswJmSw"
+  },
+  {
+    "source": "google_places",
+    "name": "All Service Roofing",
+    "address": "16371 Hemlock St, Fountain Valley, CA 92708, United States",
+    "rating": 4.9,
+    "reviews": 106,
+    "location": {
+      "lat": 33.7252132,
+      "lng": -117.9619315
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ97l9FGEn3YARTd1GkMq9R5I"
+  },
+  {
+    "source": "google_places",
+    "name": "Superior Roofing Systems",
+    "address": "1101 E Gene Autry Way, Anaheim, CA 92805, United States",
+    "rating": 4.9,
+    "reviews": 80,
+    "location": {
+      "lat": 33.8001756,
+      "lng": -117.895759
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJOxatdtHb3IARyh7gNrdgYUg"
+  },
+  {
+    "source": "google_places",
+    "name": "Master Roofing Inc.",
+    "address": "2131 Placentia Ave Unit A, Costa Mesa, CA 92627, United States",
+    "rating": 4.8,
+    "reviews": 120,
+    "location": {
+      "lat": 33.6516161,
+      "lng": -117.932441
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZQD8K6nf3IARl-TLtIPvYQA"
+  },
+  {
+    "source": "google_places",
+    "name": "Stay Dry Roofing Co.",
+    "address": "1820 S Grand Ave, Santa Ana, CA 95014, United States",
+    "rating": 4.8,
+    "reviews": 22,
+    "location": {
+      "lat": 33.7232133,
+      "lng": -117.8507191
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJtTPlJkbZ3IARmW48C43cBq4"
+  },
+  {
+    "source": "google_places",
+    "name": "Optimal Roofing & Solar",
+    "address": "15941 Red Hill Ave, North Tustin, CA 92705, United States",
+    "rating": 4.9,
+    "reviews": 16,
+    "location": {
+      "lat": 33.7124616,
+      "lng": -117.8373543
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ_e6Aiirf3IARovo8BDfirlo"
+  },
+  {
+    "source": "google_places",
+    "name": "Bartlett Roofing",
+    "address": "18019 Sky Park Cir Suite G, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 10,
+    "location": {
+      "lat": 33.6881944,
+      "lng": -117.8551262
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJhzz5ya_f3IARhAdMQn3HmUk"
+  },
+  {
+    "source": "google_places",
+    "name": "S New Roof",
+    "address": "1415 17th St Suite 220 A, Santa Ana, CA 92705, United States",
+    "rating": 5,
+    "reviews": 5,
+    "location": {
+      "lat": 33.7602309,
+      "lng": -117.8481976
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ2d_W3n3Z3IAR4mlnE9r_Y_E"
+  },
+  {
+    "source": "google_places",
+    "name": "Horizon Roofing",
+    "address": "2030 Main St # 1300, Irvine, CA 92614, United States",
+    "rating": 4.8,
+    "reviews": 59,
+    "location": {
+      "lat": 33.6831353,
+      "lng": -117.8531664
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "general_contractor",
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYx300_rW3IARI1BtNBxtNUs"
+  },
+  {
+    "source": "google_places",
+    "name": "Specialist Roofing & Repair",
+    "address": "586 N Batavia St, Orange, CA 92868, United States",
+    "rating": 4.9,
+    "reviews": 245,
+    "location": {
+      "lat": 33.796648,
+      "lng": -117.862961
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJxZqTrIrBwoARPyOIKvrLj70"
+  },
+  {
+    "source": "google_places",
+    "name": "Santa Ana Roofing",
+    "address": "301 W 4th St #3, Santa Ana, CA 92701, United States",
+    "rating": 5,
+    "reviews": 16,
+    "location": {
+      "lat": 33.7482421,
+      "lng": -117.8699509
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJMXoEcgfZ3IARqQJEvkVy9Ew"
+  },
+  {
+    "source": "google_places",
+    "name": "Meyers Roofing Co",
+    "address": "17322 Murphy Ave, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 83,
+    "location": {
+      "lat": 33.6832647,
+      "lng": -117.8332138
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJucIasC1AsUARvpUvrS9qsx0"
+  },
+  {
+    "source": "google_places",
+    "name": "Tustin Roofing Company",
+    "address": "13771 Newport Ave #278, Tustin, CA 92780, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 33.7408421,
+      "lng": -117.8208017
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVzfvJ3fb3IARU-kgRmaOCys"
+  },
+  {
+    "source": "google_places",
+    "name": "One Stop Roofing",
+    "address": "2302 S Fairview St, Santa Ana, CA 92704, United States",
+    "rating": 5,
+    "reviews": 149,
+    "location": {
+      "lat": 33.7163378,
+      "lng": -117.9082969
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZcb-U1fv3IARlGzCfE1BTPM"
+  },
+  {
+    "source": "google_places",
+    "name": "Premium Roofing Systems",
+    "address": "1110 E 4th St, Santa Ana, CA 92701, United States",
+    "rating": 4.8,
+    "reviews": 98,
+    "location": {
+      "lat": 33.7476765,
+      "lng": -117.8537716
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJR7KQFfQh3YARWtwkZjNmsIk"
+  },
+  {
+    "source": "google_places",
+    "name": "U.S. Best Roofing, Inc.",
+    "address": "2913 El Camino Real #608, Tustin, CA 92782, United States",
+    "rating": 5,
+    "reviews": 15,
+    "location": {
+      "lat": 33.7248362,
+      "lng": -117.7932679
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJpxjoZqbd3IARDI-rXzuwSV4"
+  },
+  {
+    "source": "google_places",
+    "name": "Fox Roofing Company",
+    "address": "3333 Michelson Dr #300, Irvine, CA 92612, United States",
+    "rating": 5,
+    "reviews": 66,
+    "location": {
+      "lat": 33.67246660000001,
+      "lng": -117.8437194
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJNwj_t_g_JU4R3numuCQ82Kg"
+  },
+  {
+    "source": "google_places",
+    "name": "South County Roofing",
+    "address": "23511 White Dove Dr, Lake Forest, CA 92630, United States",
+    "rating": 4.7,
+    "reviews": 27,
+    "location": {
+      "lat": 33.6211523,
+      "lng": -117.7119769
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJfQWFE_Xo3IARheZI06_S75A"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing, Inc.",
+    "address": "18271 Gramercy Dr, Santa Ana, CA 92705, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 33.7653721,
+      "lng": -117.8138451
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJr6wl13SSCSURePL0EajDy0E"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing",
+    "address": "Irvine, CA 92602, United States",
+    "rating": 4.8,
+    "reviews": 112,
+    "location": {
+      "lat": 33.7514861,
+      "lng": -117.7549295
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJp6zleYbg3IAR1TTSKRlTp84"
+  },
+  {
+    "source": "google_places",
+    "name": "Bartlett Roofing",
+    "address": "18019 Sky Park Cir Suite G, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 10,
+    "location": {
+      "lat": 33.6881944,
+      "lng": -117.8551262
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJhzz5ya_f3IARhAdMQn3HmUk"
+  },
+  {
+    "source": "google_places",
+    "name": "Top Roofing Services",
+    "address": "2051 E Cerritos Ave STE 8C, Anaheim, CA 92806, United States",
+    "rating": 5,
+    "reviews": 45,
+    "location": {
+      "lat": 33.811339,
+      "lng": -117.8874754
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYWkLJ5fb3IAR60JvaT6Ja1Y"
+  },
+  {
+    "source": "google_places",
+    "name": "Ocean Roofing Inc",
+    "address": "515 S Broadway, Santa Ana, CA 92701, United States",
+    "rating": 5,
+    "reviews": 16,
+    "location": {
+      "lat": 33.740167,
+      "lng": -117.8695449
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJfYpoQ4_Z3IARkaNqYdKv8tM"
+  },
+  {
+    "source": "google_places",
+    "name": "Stay Dry Roofing Co.",
+    "address": "1820 S Grand Ave, Santa Ana, CA 95014, United States",
+    "rating": 4.8,
+    "reviews": 22,
+    "location": {
+      "lat": 33.7232133,
+      "lng": -117.8507191
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJtTPlJkbZ3IARmW48C43cBq4"
+  },
+  {
+    "source": "google_places",
+    "name": "Hercules Roofing",
+    "address": "7755 Center Avenue suite 1100, Unit B, Huntington Beach, CA 92647, United States",
+    "rating": 5,
+    "reviews": 108,
+    "location": {
+      "lat": 33.7222328,
+      "lng": -118.0009789
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJy-1rwZYn3YARbjJRQVpCP1w"
+  },
+  {
+    "source": "google_places",
+    "name": "Royal Roofing CA",
+    "address": "109 Northcrest Dr, South San Francisco, CA 94080, United States",
+    "rating": 4.9,
+    "reviews": 74,
+    "location": {
+      "lat": 37.670442,
+      "lng": -122.4212377
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJX96YNjRzSS8R0FiPHLS3VkI"
+  },
+  {
+    "source": "google_places",
+    "name": "Power Roofing Orange County",
+    "address": "3301 Michelson Dr Suite 2417, Irvine, CA 92612, United States",
+    "rating": 4.8,
+    "reviews": 19,
+    "location": {
+      "lat": 33.6712303,
+      "lng": -117.8440556
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJMVci1pKZi6ARri-cQFa1Hp8"
+  },
+  {
+    "source": "google_places",
+    "name": "Specialist Roofing & Repair",
+    "address": "586 N Batavia St, Orange, CA 92868, United States",
+    "rating": 4.9,
+    "reviews": 245,
+    "location": {
+      "lat": 33.796648,
+      "lng": -117.862961
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJxZqTrIrBwoARPyOIKvrLj70"
+  },
+  {
+    "source": "google_places",
+    "name": "Santa Ana Roofing",
+    "address": "301 W 4th St #3, Santa Ana, CA 92701, United States",
+    "rating": 5,
+    "reviews": 16,
+    "location": {
+      "lat": 33.7482421,
+      "lng": -117.8699509
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJMXoEcgfZ3IARqQJEvkVy9Ew"
+  },
+  {
+    "source": "google_places",
+    "name": "Tustin Roofing Company",
+    "address": "13771 Newport Ave #278, Tustin, CA 92780, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 33.7408421,
+      "lng": -117.8208017
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVzfvJ3fb3IARU-kgRmaOCys"
+  },
+  {
+    "source": "google_places",
+    "name": "Horizon Roofing",
+    "address": "2030 Main St # 1300, Irvine, CA 92614, United States",
+    "rating": 4.8,
+    "reviews": 59,
+    "location": {
+      "lat": 33.6831353,
+      "lng": -117.8531664
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "general_contractor",
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYx300_rW3IARI1BtNBxtNUs"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing",
+    "address": "Irvine, CA 92602, United States",
+    "rating": 4.8,
+    "reviews": 112,
+    "location": {
+      "lat": 33.7514861,
+      "lng": -117.7549295
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJp6zleYbg3IAR1TTSKRlTp84"
+  },
+  {
+    "source": "google_places",
+    "name": "Top Roofing Services",
+    "address": "2051 E Cerritos Ave STE 8C, Anaheim, CA 92806, United States",
+    "rating": 5,
+    "reviews": 45,
+    "location": {
+      "lat": 33.811339,
+      "lng": -117.8874754
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYWkLJ5fb3IAR60JvaT6Ja1Y"
+  },
+  {
+    "source": "google_places",
+    "name": "One Stop Roofing",
+    "address": "2302 S Fairview St, Santa Ana, CA 92704, United States",
+    "rating": 5,
+    "reviews": 149,
+    "location": {
+      "lat": 33.7163378,
+      "lng": -117.9082969
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZcb-U1fv3IARlGzCfE1BTPM"
+  },
+  {
+    "source": "google_places",
+    "name": "Meyers Roofing Co",
+    "address": "17322 Murphy Ave, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 83,
+    "location": {
+      "lat": 33.6832647,
+      "lng": -117.8332138
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJucIasC1AsUARvpUvrS9qsx0"
+  },
+  {
+    "source": "google_places",
+    "name": "Fox Roofing Company",
+    "address": "3333 Michelson Dr #300, Irvine, CA 92612, United States",
+    "rating": 5,
+    "reviews": 66,
+    "location": {
+      "lat": 33.67246660000001,
+      "lng": -117.8437194
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJNwj_t_g_JU4R3numuCQ82Kg"
+  },
+  {
+    "source": "google_places",
+    "name": "Garden Grove Roof Pros",
+    "address": "12570 Industry St, Garden Grove, CA 92845, United States",
+    "rating": 5,
+    "reviews": 42,
+    "location": {
+      "lat": 33.7796284,
+      "lng": -118.0074346
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJUb4I9zsv3YARZ6CZzgd6m3I"
+  },
+  {
+    "source": "google_places",
+    "name": "Guardian Roofs",
+    "address": "1010 N Batavia St Suite F, Orange, CA 92867, United States",
+    "rating": 4.7,
+    "reviews": 287,
+    "location": {
+      "lat": 33.8046579,
+      "lng": -117.8622328
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJJ7poBG_X3IARxNWcbswJmSw"
+  },
+  {
+    "source": "google_places",
+    "name": "All In Roofing",
+    "address": "800 S Eastman Ave, Los Angeles, CA 90023, United States",
+    "rating": 5,
+    "reviews": 207,
+    "location": {
+      "lat": 34.0253631,
+      "lng": -118.1859003
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJq3f6zzwuMYQRWIH6DRkt5ls"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing, Inc.",
+    "address": "18271 Gramercy Dr, Santa Ana, CA 92705, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 33.7653721,
+      "lng": -117.8138451
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJr6wl13SSCSURePL0EajDy0E"
+  },
+  {
+    "source": "google_places",
+    "name": "S New Roof",
+    "address": "1415 17th St Suite 220 A, Santa Ana, CA 92705, United States",
+    "rating": 5,
+    "reviews": 5,
+    "location": {
+      "lat": 33.7602309,
+      "lng": -117.8481976
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ2d_W3n3Z3IAR4mlnE9r_Y_E"
+  },
+  {
+    "source": "google_places",
+    "name": "U.S. Best Roofing, Inc.",
+    "address": "2913 El Camino Real #608, Tustin, CA 92782, United States",
+    "rating": 5,
+    "reviews": 15,
+    "location": {
+      "lat": 33.7248362,
+      "lng": -117.7932679
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJpxjoZqbd3IARDI-rXzuwSV4"
+  },
+  {
+    "source": "google_places",
+    "name": "Bella's Kitchen Roof Top",
+    "address": "FAM Co, 1900 17th St, Santa Ana, CA 92701, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 33.759579,
+      "lng": -117.8403918
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJeZsRkKnZ3IARUyAuyPx2sjQ"
+  },
+  {
+    "source": "google_places",
+    "name": "Superior Roofing Systems",
+    "address": "1101 E Gene Autry Way, Anaheim, CA 92805, United States",
+    "rating": 4.9,
+    "reviews": 80,
+    "location": {
+      "lat": 33.8001756,
+      "lng": -117.895759
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJOxatdtHb3IARyh7gNrdgYUg"
+  },
+  {
+    "source": "google_places",
+    "name": "Laguna Hills Roofing",
+    "address": "23141 Moulton Pkwy, Laguna Hills, CA 92653, United States",
+    "rating": 5,
+    "reviews": 14,
+    "location": {
+      "lat": 33.6263021,
+      "lng": -117.7322518
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJfWtp_GHo3IARwrvbeK7YK9I"
+  },
+  {
+    "source": "google_places",
+    "name": "Optimal Roofing & Solar",
+    "address": "15941 Red Hill Ave, North Tustin, CA 92705, United States",
+    "rating": 4.9,
+    "reviews": 16,
+    "location": {
+      "lat": 33.7124616,
+      "lng": -117.8373543
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ_e6Aiirf3IARovo8BDfirlo"
+  },
+  {
+    "source": "google_places",
+    "name": "The Affordable Roofers",
+    "address": "565 W Lambert Rd, Brea, CA 92821, United States",
+    "rating": 5,
+    "reviews": 20,
+    "location": {
+      "lat": 33.9251599,
+      "lng": -117.90468
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJQRYOTJHV3IARQXl1RoX5fl8"
+  },
+  {
+    "source": "google_places",
+    "name": "Tustin Roofing Company",
+    "address": "13771 Newport Ave #278, Tustin, CA 92780, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 33.7408421,
+      "lng": -117.8208017
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVzfvJ3fb3IARU-kgRmaOCys"
+  },
+  {
+    "source": "google_places",
+    "name": "Top Roofing Services",
+    "address": "2051 E Cerritos Ave STE 8C, Anaheim, CA 92806, United States",
+    "rating": 5,
+    "reviews": 45,
+    "location": {
+      "lat": 33.811339,
+      "lng": -117.8874754
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYWkLJ5fb3IAR60JvaT6Ja1Y"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing",
+    "address": "Irvine, CA 92602, United States",
+    "rating": 4.8,
+    "reviews": 112,
+    "location": {
+      "lat": 33.7514861,
+      "lng": -117.7549295
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJp6zleYbg3IAR1TTSKRlTp84"
+  },
+  {
+    "source": "google_places",
+    "name": "Meyers Roofing Co",
+    "address": "17322 Murphy Ave, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 83,
+    "location": {
+      "lat": 33.6832647,
+      "lng": -117.8332138
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJucIasC1AsUARvpUvrS9qsx0"
+  },
+  {
+    "source": "google_places",
+    "name": "Horizon Roofing",
+    "address": "2030 Main St # 1300, Irvine, CA 92614, United States",
+    "rating": 4.8,
+    "reviews": 59,
+    "location": {
+      "lat": 33.6831353,
+      "lng": -117.8531664
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "general_contractor",
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYx300_rW3IARI1BtNBxtNUs"
+  },
+  {
+    "source": "google_places",
+    "name": "Stay Dry Roofing Co.",
+    "address": "1820 S Grand Ave, Santa Ana, CA 95014, United States",
+    "rating": 4.8,
+    "reviews": 22,
+    "location": {
+      "lat": 33.7232133,
+      "lng": -117.8507191
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJtTPlJkbZ3IARmW48C43cBq4"
+  },
+  {
+    "source": "google_places",
+    "name": "One Stop Roofing",
+    "address": "2302 S Fairview St, Santa Ana, CA 92704, United States",
+    "rating": 5,
+    "reviews": 149,
+    "location": {
+      "lat": 33.7163378,
+      "lng": -117.9082969
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZcb-U1fv3IARlGzCfE1BTPM"
+  },
+  {
+    "source": "google_places",
+    "name": "Optimal Roofing & Solar",
+    "address": "15941 Red Hill Ave, North Tustin, CA 92705, United States",
+    "rating": 4.9,
+    "reviews": 16,
+    "location": {
+      "lat": 33.7124616,
+      "lng": -117.8373543
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ_e6Aiirf3IARovo8BDfirlo"
+  },
+  {
+    "source": "google_places",
+    "name": "Santa Ana Roofing",
+    "address": "301 W 4th St #3, Santa Ana, CA 92701, United States",
+    "rating": 5,
+    "reviews": 16,
+    "location": {
+      "lat": 33.7482421,
+      "lng": -117.8699509
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJMXoEcgfZ3IARqQJEvkVy9Ew"
+  },
+  {
+    "source": "google_places",
+    "name": "U.S. Best Roofing, Inc.",
+    "address": "2913 El Camino Real #608, Tustin, CA 92782, United States",
+    "rating": 5,
+    "reviews": 15,
+    "location": {
+      "lat": 33.7248362,
+      "lng": -117.7932679
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJpxjoZqbd3IARDI-rXzuwSV4"
+  },
+  {
+    "source": "google_places",
+    "name": "Specialist Roofing & Repair",
+    "address": "586 N Batavia St, Orange, CA 92868, United States",
+    "rating": 4.9,
+    "reviews": 245,
+    "location": {
+      "lat": 33.796648,
+      "lng": -117.862961
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJxZqTrIrBwoARPyOIKvrLj70"
+  },
+  {
+    "source": "google_places",
+    "name": "Power Roofing Orange County",
+    "address": "3301 Michelson Dr Suite 2417, Irvine, CA 92612, United States",
+    "rating": 4.8,
+    "reviews": 19,
+    "location": {
+      "lat": 33.6712303,
+      "lng": -117.8440556
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJMVci1pKZi6ARri-cQFa1Hp8"
+  },
+  {
+    "source": "google_places",
+    "name": "Premium Roofing Systems",
+    "address": "1110 E 4th St, Santa Ana, CA 92701, United States",
+    "rating": 4.8,
+    "reviews": 98,
+    "location": {
+      "lat": 33.7476765,
+      "lng": -117.8537716
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJR7KQFfQh3YARWtwkZjNmsIk"
+  },
+  {
+    "source": "google_places",
+    "name": "Bartlett Roofing",
+    "address": "18019 Sky Park Cir Suite G, Irvine, CA 92614, United States",
+    "rating": 5,
+    "reviews": 10,
+    "location": {
+      "lat": 33.6881944,
+      "lng": -117.8551262
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJhzz5ya_f3IARhAdMQn3HmUk"
+  },
+  {
+    "source": "google_places",
+    "name": "Master Roofing Inc.",
+    "address": "2131 Placentia Ave Unit A, Costa Mesa, CA 92627, United States",
+    "rating": 4.8,
+    "reviews": 120,
+    "location": {
+      "lat": 33.6516161,
+      "lng": -117.932441
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZQD8K6nf3IARl-TLtIPvYQA"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing, Inc.",
+    "address": "18271 Gramercy Dr, Santa Ana, CA 92705, United States",
+    "rating": 5,
+    "reviews": 2,
+    "location": {
+      "lat": 33.7653721,
+      "lng": -117.8138451
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJr6wl13SSCSURePL0EajDy0E"
+  },
+  {
+    "source": "google_places",
+    "name": "Fox Roofing Company",
+    "address": "3333 Michelson Dr #300, Irvine, CA 92612, United States",
+    "rating": 5,
+    "reviews": 66,
+    "location": {
+      "lat": 33.67246660000001,
+      "lng": -117.8437194
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJNwj_t_g_JU4R3numuCQ82Kg"
+  },
+  {
+    "source": "google_places",
+    "name": "S New Roof",
+    "address": "1415 17th St Suite 220 A, Santa Ana, CA 92705, United States",
+    "rating": 5,
+    "reviews": 5,
+    "location": {
+      "lat": 33.7602309,
+      "lng": -117.8481976
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJ2d_W3n3Z3IAR4mlnE9r_Y_E"
+  },
+  {
+    "source": "google_places",
+    "name": "Hercules Roofing",
+    "address": "7755 Center Avenue suite 1100, Unit B, Huntington Beach, CA 92647, United States",
+    "rating": 5,
+    "reviews": 108,
+    "location": {
+      "lat": 33.7222328,
+      "lng": -118.0009789
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJy-1rwZYn3YARbjJRQVpCP1w"
+  },
+  {
+    "source": "google_places",
+    "name": "Pacific Coast Roofing INC.",
+    "address": "418 W Jonquil Rd, Santa Ana, CA 92706, United States",
+    "rating": 4.5,
+    "reviews": 27,
+    "location": {
+      "lat": 33.7724783,
+      "lng": -117.8725012
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJU4m_K83Z3IARB1XlSwySmm8"
+  },
+  {
+    "source": "google_places",
+    "name": "Horizon Roofing",
+    "address": "2030 Main St # 1300, Irvine, CA 92614, United States",
+    "rating": 4.8,
+    "reviews": 59,
+    "location": {
+      "lat": 33.6831353,
+      "lng": -117.8531664
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "general_contractor",
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYx300_rW3IARI1BtNBxtNUs"
+  },
+  {
+    "source": "google_places",
+    "name": "Specialist Roofing & Repair",
+    "address": "586 N Batavia St, Orange, CA 92868, United States",
+    "rating": 4.9,
+    "reviews": 245,
+    "location": {
+      "lat": 33.796648,
+      "lng": -117.862961
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJxZqTrIrBwoARPyOIKvrLj70"
+  },
+  {
+    "source": "google_places",
+    "name": "Roof Rx",
+    "address": "333 City Blvd W #1700, Orange, CA 92868, United States",
+    "rating": 4.1,
+    "reviews": 120,
+    "location": {
+      "lat": 33.7870982,
+      "lng": -117.8936947
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJxVoBH27V3IARIoRFxRIEmJk"
+  },
+  {
+    "source": "google_places",
+    "name": "Fox Roofing Company",
+    "address": "3333 Michelson Dr #300, Irvine, CA 92612, United States",
+    "rating": 5,
+    "reviews": 66,
+    "location": {
+      "lat": 33.67246660000001,
+      "lng": -117.8437194
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJNwj_t_g_JU4R3numuCQ82Kg"
+  },
+  {
+    "source": "google_places",
+    "name": "RX Roof Repair & Commercial Roofing",
+    "address": "4630 Campus Dr, Newport Beach, CA 92660, United States",
+    "rating": 4.5,
+    "reviews": 24,
+    "location": {
+      "lat": 33.670974,
+      "lng": -117.865357
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJA-CHPIvT3ocRy9KoeB0HWLM"
+  },
+  {
+    "source": "google_places",
+    "name": "Tustin Roofing Company",
+    "address": "13771 Newport Ave #278, Tustin, CA 92780, United States",
+    "rating": 5,
+    "reviews": 1,
+    "location": {
+      "lat": 33.7408421,
+      "lng": -117.8208017
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJVzfvJ3fb3IARU-kgRmaOCys"
+  },
+  {
+    "source": "google_places",
+    "name": "Ocean Roofing Inc",
+    "address": "515 S Broadway, Santa Ana, CA 92701, United States",
+    "rating": 5,
+    "reviews": 16,
+    "location": {
+      "lat": 33.740167,
+      "lng": -117.8695449
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJfYpoQ4_Z3IARkaNqYdKv8tM"
+  },
+  {
+    "source": "google_places",
+    "name": "One Stop Roofing",
+    "address": "2302 S Fairview St, Santa Ana, CA 92704, United States",
+    "rating": 5,
+    "reviews": 149,
+    "location": {
+      "lat": 33.7163378,
+      "lng": -117.9082969
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJZcb-U1fv3IARlGzCfE1BTPM"
+  },
+  {
+    "source": "google_places",
+    "name": "Top Roofing Services",
+    "address": "2051 E Cerritos Ave STE 8C, Anaheim, CA 92806, United States",
+    "rating": 5,
+    "reviews": 45,
+    "location": {
+      "lat": 33.811339,
+      "lng": -117.8874754
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJYWkLJ5fb3IAR60JvaT6Ja1Y"
+  },
+  {
+    "source": "google_places",
+    "name": "H&N Roofs",
+    "address": "2701 E Gage Ave #418, Huntington Park, CA 90255, United States",
+    "rating": 4.8,
+    "reviews": 67,
+    "location": {
+      "lat": 33.9819484,
+      "lng": -118.2222842
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJAVGvt1fJwoAR1W_IxRE40is"
+  },
+  {
+    "source": "google_places",
+    "name": "XenoFix Pro Roofers",
+    "address": "4850 Rivergrade Rd, Irwindale, CA 91706, United States",
+    "rating": 4.9,
+    "reviews": 28,
+    "location": {
+      "lat": 34.095249,
+      "lng": -117.9880948
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJpaoFX-rZwoAReodITL1gjcU"
+  },
+  {
+    "source": "google_places",
+    "name": "The Affordable Roofers",
+    "address": "565 W Lambert Rd, Brea, CA 92821, United States",
+    "rating": 5,
+    "reviews": 20,
+    "location": {
+      "lat": 33.9251599,
+      "lng": -117.90468
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJQRYOTJHV3IARQXl1RoX5fl8"
+  },
+  {
+    "source": "google_places",
+    "name": "Garden Grove Roof Pros",
+    "address": "12570 Industry St, Garden Grove, CA 92845, United States",
+    "rating": 5,
+    "reviews": 42,
+    "location": {
+      "lat": 33.7796284,
+      "lng": -118.0074346
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJUb4I9zsv3YARZ6CZzgd6m3I"
+  },
+  {
+    "source": "google_places",
+    "name": "XYZ Cypress Roofers",
+    "address": "4919 Lincoln Ave, Cypress, CA 90630, United States",
+    "rating": 3.4,
+    "reviews": 5,
+    "location": {
+      "lat": 33.832634,
+      "lng": -118.047164
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJIxvByAq5woARvaLlTJw4xkI"
+  },
+  {
+    "source": "google_places",
+    "name": "Superior Roofing Systems",
+    "address": "1101 E Gene Autry Way, Anaheim, CA 92805, United States",
+    "rating": 4.9,
+    "reviews": 80,
+    "location": {
+      "lat": 33.8001756,
+      "lng": -117.895759
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJOxatdtHb3IARyh7gNrdgYUg"
+  },
+  {
+    "source": "google_places",
+    "name": "Above It All Roofing",
+    "address": "Irvine, CA 92602, United States",
+    "rating": 4.8,
+    "reviews": 112,
+    "location": {
+      "lat": 33.7514861,
+      "lng": -117.7549295
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJp6zleYbg3IAR1TTSKRlTp84"
+  },
+  {
+    "source": "google_places",
+    "name": "Top Roof Wizards Co.",
+    "address": "10622 Lampson Ave, Garden Grove, CA 92840, United States",
+    "rating": 5,
+    "reviews": 5,
+    "location": {
+      "lat": 33.7812059,
+      "lng": -117.9475363
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJt3aPfWMp3YARmkDOr9rsmno"
+  },
+  {
+    "source": "google_places",
+    "name": "Antis Roofing & Waterproofing",
+    "address": "2649 Campus Dr, Irvine, CA 92612, United States",
+    "rating": 4.8,
+    "reviews": 355,
+    "location": {
+      "lat": 33.6672543,
+      "lng": -117.8553135
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "general_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJiWooFmPo3IARfeQ22Ilir5w"
+  },
+  {
+    "source": "google_places",
+    "name": "Terrazas Roofing",
+    "address": "3200 Park Center Dr #1400, Costa Mesa, CA 92626, United States",
+    "rating": 5,
+    "reviews": 33,
+    "location": {
+      "lat": 33.6887946,
+      "lng": -117.8828356
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJcy1U3QLf3IARKRHxfGtfT3I"
+  },
+  {
+    "source": "google_places",
+    "name": "Rexway Roofing Co",
+    "address": "507 S Azusa Ave # C, La Puente, CA 91744, United States",
+    "rating": 5,
+    "reviews": 10,
+    "location": {
+      "lat": 34.0262578,
+      "lng": -117.9175583
+    },
+    "business_status": "OPERATIONAL",
+    "types": [
+      "roofing_contractor",
+      "point_of_interest",
+      "establishment"
+    ],
+    "place_id": "ChIJy2SWdQIqw4ARCijQcCaS0xo"
+  }
+]

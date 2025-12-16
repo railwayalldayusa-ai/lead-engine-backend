@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS buyers (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  business_name TEXT,
+  email TEXT UNIQUE,
+  city TEXT,
+  source TEXT,
+  radius_miles INTEGER DEFAULT 25,
+  active INTEGER DEFAULT 1,
+  created_at TEXT DEFAULT CURRENT_TIMESTAMP
+);

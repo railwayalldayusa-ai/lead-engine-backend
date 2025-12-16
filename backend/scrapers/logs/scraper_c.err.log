@@ -1,0 +1,9 @@
+C:\scrapers\scraper_c.exe : The term 'C:\scrapers\scraper_c.exe' is not recognized as the name of a cmdlet, function, 
+script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is 
+correct and try again.
+At line:1 char:1
++ C:\scrapers\scraper_c.exe --mode live
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\scrapers\scraper_c.exe:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
